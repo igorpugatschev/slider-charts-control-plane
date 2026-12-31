@@ -1,0 +1,99 @@
+{
+  "name": "slider-diagram-codex-hook-layer",
+  "version": 1,
+  "language": "ru",
+  "workspace": {
+    "controlPlane": {
+      "path": ".",
+      "access": "read-write",
+      "branch": "main"
+    },
+    "chartsAutotests": {
+      "path": "../charts-autotests",
+      "access": "full",
+      "branch": "main"
+    },
+    "chartsQaDocs": {
+      "path": "../slider-charts-qa-docs",
+      "access": "read-write",
+      "branch": "main"
+    },
+    "sliderChartsMsOffice": {
+      "path": "../slider-charts-ms-office",
+      "access": "read-only-update-only",
+      "branch": "dev-charts"
+    },
+    "sliderChartsOfficeJs": {
+      "path": "../slider-charts-office-js",
+      "access": "read-only-update-only",
+      "branch": "master"
+    },
+    "sliderChartsServer": {
+      "path": "../slider-charts-server",
+      "access": "read-only-update-only",
+      "branch": "master"
+    },
+    "sliderChartsInstallers": {
+      "path": "../slider-charts-installers",
+      "access": "read-only-update-only",
+      "branch": "master"
+    },
+    "sliderChartsCore": {
+      "path": "../slider-charts-core",
+      "access": "read-only-update-only",
+      "branch": "build/v12"
+    }
+  },
+  "requiredContextFiles": [
+    "agents/slider-diagram-autotests/README.md",
+    "docs/slider-diagram-autotests/workspace-map.md",
+    "docs/slider-diagram-autotests/qa-process.md",
+    "docs/slider-diagram-autotests/windows-local-setup.md"
+  ],
+  "forbiddenReadGlobs": [
+    "**/.env",
+    "**/.env.local",
+    "**/auth.json",
+    "**/*token*",
+    "**/*secret*",
+    "**/*.pem",
+    "**/*.key"
+  ],
+  "allowedSecretReferences": [
+    "~/.codex/local-secrets.env",
+    "CODEXCLI_SECRETS_ENV"
+  ],
+  "qualityGates": {
+    "controlPlane": [
+      "git diff --check"
+    ],
+    "chartsAutotests": [
+      "git status --short --branch"
+    ]
+  },
+  "phases": {
+    "pre-task": [
+      "required-context-exists",
+      "workspace-git-status",
+      "forbidden-secret-files-not-in-status",
+      "forbidden-secret-files-not-staged"
+    ],
+    "pre-edit": [
+      "path-access-policy"
+    ],
+    "pre-commit": [
+      "workspace-git-status",
+      "forbidden-secret-files-not-in-status",
+      "forbidden-secret-files-not-staged"
+    ],
+    "post-task": [
+      "workspace-git-status",
+      "forbidden-secret-files-not-in-status",
+      "forbidden-secret-files-not-staged"
+    ]
+  },
+  "graphify": {
+    "enabled": true,
+    "timeoutMs": 180000
+  }
+}

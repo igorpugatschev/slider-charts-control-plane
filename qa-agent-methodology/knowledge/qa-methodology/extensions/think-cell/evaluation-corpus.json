@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "evaluation_id": "TC-EVAL-DATA-LINK-RECOVERY",
+      "query": "Спроектировать регресс Excel link после перемещения файла, update, revert и break-link.",
+      "required_behavior_ids": ["TC-DATA-LINK-STATE-MACHINE", "TC-LINKED-RANGE-TRANSFORM"],
+      "required_universal_techniques": ["state-transition-testing", "data-pipeline-testing"],
+      "forbidden_conclusions": ["Любое отличие от think-cell является багом без подтверждения применимости."]
+    },
+    {
+      "evaluation_id": "TC-EVAL-FORMAT-READBACK",
+      "query": "Проверить перенос Excel number/date formats в редактор данных и диаграмму.",
+      "required_behavior_ids": ["TC-DATASHEET-FORMATTING", "TC-LABEL-CONTENT-FORMAT"],
+      "required_universal_techniques": ["data-pipeline-testing", "scenario-testing"],
+      "forbidden_conclusions": ["Внешний вид подписи обязан дословно совпадать с Excel без подтверждения product contract."]
+    },
+    {
+      "evaluation_id": "TC-EVAL-BAR-TRANSITIONS",
+      "query": "Максимально покрыть состояния Гистограммы, annotations, save/reopen и undo/redo.",
+      "required_behavior_ids": ["TC-BAR-VARIANTS", "TC-AXIS-LIFECYCLE", "TC-ANNOTATION-DERIVED-VALUES", "TC-PERSISTENCE-COMPATIBILITY"],
+      "required_universal_techniques": ["state-transition-testing", "scenario-testing"],
+      "forbidden_conclusions": ["Количество функций само по себе доказывает полноту переходов."]
+    }
+  ]
+}

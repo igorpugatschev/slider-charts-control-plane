@@ -1,0 +1,189 @@
+{
+  "assembledOn": "2026-10-15",
+  "scope": "Mac MS Office installation investigation; preserved historical results, no new execution",
+  "files": [
+    {
+      "file": "ms-office-macos-install-failure-2026-10-15.md",
+      "source": "/Volumes/SliderCS/slider/slider-charts-control-plane/docs/slider-diagram-autotests/ms-office-macos-install-failure-2026-10-15.md",
+      "sourceSha256": "b1154f0720e0a744fe722ef6f97a4d63b916f7c6424e1c343906a8e185aed2df",
+      "sha256": "b1154f0720e0a744fe722ef6f97a4d63b916f7c6424e1c343906a8e185aed2df",
+      "kind": "report_snapshot_links_adjusted"
+    },
+    {
+      "file": "ms-office-macos-recovery-verdict-2026-10-15.md",
+      "source": "/Volumes/SliderCS/slider/slider-charts-control-plane/docs/slider-diagram-autotests/ms-office-macos-recovery-verdict-2026-10-15.md",
+      "sourceSha256": "9fd58bb79ae363ed8ce6f601c38c6b449abccf10c6707398a90c03aea341f94d",
+      "sha256": "9fd58bb79ae363ed8ce6f601c38c6b449abccf10c6707398a90c03aea341f94d",
+      "kind": "report_snapshot_links_adjusted"
+    },
+    {
+      "file": "macos-27-security-developer-report-2026-10-15.md",
+      "source": "/Volumes/SliderCS/slider/slider-charts-control-plane/docs/slider-diagram-autotests/macos-27-security-developer-report-2026-10-15.md",
+      "sourceSha256": "83f846ad740e21c91d8e1ac851f57b79bd8824a5a0129a5cf1953d9653594d45",
+      "sha256": "83f846ad740e21c91d8e1ac851f57b79bd8824a5a0129a5cf1953d9653594d45",
+      "kind": "report_snapshot_links_adjusted"
+    },
+    {
+      "file": "ms-office-macos-prerelease-2026-10-15.md",
+      "source": "/Volumes/SliderCS/slider/slider-charts-control-plane/docs/slider-diagram-autotests/ms-office-macos-prerelease-2026-10-15.md",
+      "sourceSha256": "112034f431f34f895e94d594fb72bb9192106adfe1a170daa547469adf9e7011",
+      "sha256": "112034f431f34f895e94d594fb72bb9192106adfe1a170daa547469adf9e7011",
+      "kind": "report_snapshot_links_adjusted"
+    },
+    {
+      "file": ".reports/evidence/automated-package-gate-sandbox.json",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/automated-package-gate-sandbox.json",
+      "sha256": "80778ed3c68704c7355c65e53f14f46251da9370de61c3eecde23edf61b58359",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/automated-package-gate.json",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/automated-package-gate.json",
+      "sha256": "308bb25c071a0dfeeda687b8456c403b3dabb579d18da13064594bb713f878a4",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/installation-failure-20261015.json",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/installation-failure-20261015.json",
+      "sha256": "72b1faf2922d3c9ddc45e2094feedfd29594a2fe41dbe20899318d3729b2b01c",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/installation-failure-20261015.log",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/installation-failure-20261015.log",
+      "sha256": "06cf2a71d666c5a80c777a3d1d4e921f04eb0c44b7808634461dcc89b82f6c2f",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/manifest-service-contract-final.json",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/manifest-service-contract-final.json",
+      "sha256": "6535273a6cfe5f4ea267af356d5d74c57f816c63c0ed95f9e0158f92e23c138b",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/manifest-service-contract.json",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/manifest-service-contract.json",
+      "sha256": "6535273a6cfe5f4ea267af356d5d74c57f816c63c0ed95f9e0158f92e23c138b",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/official-manifest-validation.json",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/official-manifest-validation.json",
+      "sha256": "81993c0d7f6587e8745a5c7dc184112cfb02b5932523f7d1ce0dc83b449451f8",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/original-server-startup-after-install.log",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/original-server-startup-after-install.log",
+      "sha256": "921e45adc77e0e20f6ad29ef723d32d7c0bf2e3e62ac662491dee269987048f2",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/package-installed-identity.json",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/package-installed-identity.json",
+      "sha256": "211a789790fa7e0309098ae82636bcd923c191c6ae4445d3425dadc2371e678e",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/post-failed-install-gate.json",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/post-failed-install-gate.json",
+      "sha256": "308bb25c071a0dfeeda687b8456c403b3dabb579d18da13064594bb713f878a4",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/recovery-controlled-comparison.json",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/recovery-controlled-comparison.json",
+      "sha256": "43d812dde0d89a2818c2c48b18b1482e699f9ef7a05944d0b5a91ccddc446619",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/server-control-adhoc-runtime-jit-only.log",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/server-control-adhoc-runtime-jit-only.log",
+      "sha256": "4aa708eee031b6dc04a12ceae57e5f30c9a44f1ac608cf41cbb5b7c335546562",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/server-control-adhoc-runtime-no-entitlements.log",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/server-control-adhoc-runtime-no-entitlements.log",
+      "sha256": "375021c1de661f322254c0a529491d052201e2d27f504c8aa746866f34f04288",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/server-control-slider-diagram-macos.log",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/server-control-slider-diagram-macos.log",
+      "sha256": "87eaf741d2302fcfdd28d9d686b687696eb50ce81d001d177d0347fa38947211",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/server-entitlement-controls-fixed-identifier.json",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/server-entitlement-controls-fixed-identifier.json",
+      "sha256": "1b8bb0ab0d79b95109dba12198c61e9df016543cdb28eefab7c4a9d8346b666c",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/server-entitlement-controls.json",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/server-entitlement-controls.json",
+      "sha256": "2fe0951d12716d21682991ef0ae9e16212cd45f394c838066338e03892396021",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/server-fixed-id-adhoc-runtime-jit-only.log",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/server-fixed-id-adhoc-runtime-jit-only.log",
+      "sha256": "35163f3ae52ac3ed0818aebaa8e88d3823186c8853a7b31b67c9d7015312cbfc",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/server-fixed-id-adhoc-runtime-no-entitlements.log",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/server-fixed-id-adhoc-runtime-no-entitlements.log",
+      "sha256": "63c0eb8e35a7b66422d70d681648a5d8dbcc9b9b7ef430697f7d8c8d154b846f",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/evidence/server-fixed-id-slider-diagram-macos.log",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/artifacts/ms-macos/server-fixed-id-slider-diagram-macos.log",
+      "sha256": "629c85c621f8eaf193aeb9ece5a66405cbb386347e2c1c45c716a6ced6a75ffc",
+      "kind": "original_runtime_evidence"
+    },
+    {
+      "file": ".reports/tools/probe-ms-service.py",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/scripts/macos/probe-ms-service.py",
+      "sha256": "1571c8a4c79bde6de3270c68fc1150bae9aef1fb117c99fc59dc4d901161039d",
+      "kind": "tool_snapshot_not_executed"
+    },
+    {
+      "file": ".reports/tools/verify-ms-package.py",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/scripts/macos/verify-ms-package.py",
+      "sha256": "237785aa2ba2ebc536681e84582b14e39488ad5e42d727f0ba0b6ddd21b3b004",
+      "kind": "tool_snapshot_not_executed"
+    },
+    {
+      "file": ".reports/tools/test_verify_ms_package.py",
+      "source": "/Volumes/SliderCS/slider/charts-autotests/scripts/macos/test_verify_ms_package.py",
+      "sha256": "98cbbd4c96eeb54bf9c15c0441e20acc3f6732a4a10c288c41c570f2b6172cd0",
+      "kind": "tool_snapshot_not_executed"
+    },
+    {
+      "file": ".reports/evidence/installer-failure-user-screenshot.png",
+      "source": "/var/folders/9h/75p73rh118xc6b_m0xxz0h5c0000gn/T/codex-clipboard-a0c8f18b-10fe-4b88-a350-a5edf0767b4a.png",
+      "sha256": "648b1422299a7e629e284896ae188f0662a1393ce53d1ba92fba044660d6d0f4",
+      "kind": "user_screenshot"
+    },
+    {
+      "file": ".reports/evidence/apple-macos27-release-notes.md",
+      "source": "https://developer.apple.com/documentation/macos-release-notes/macos-27-release-notes.md",
+      "sha256": "0616186e80cae8071deee10b3010c97b1a07f128b68f340d3497d01f424c118a",
+      "kind": "official_source_snapshot"
+    }
+  ],
+  "unavailableOriginals": [
+    "~/Library/Logs/DiagnosticReports/slider-diagram-macos-2026-10-15-120319.ips"
+  ],
+  "excluded": "installer/binary/private keys/license workbook/Office control workbook; raw evidence and tools local ignored copies",
+  "supplement": "15.10.2026: solution-feasibility.md; official Apple Markdown snapshot added; original runtime files unchanged",
+  "experimentalSupplement": {
+    "report": "experimental-results-2026-10-15.md",
+    "evidenceDirectory": ".reports/experiment-20261015/",
+    "candidatePackageSha256": "72f0ee51b29da4828928fd6040c83228245a417148bb62ec193295407e564c19",
+    "classification": "LOCAL_ADHOC_DIAGNOSTIC_NOT_VENDOR_RELEASE"
+  }
+}

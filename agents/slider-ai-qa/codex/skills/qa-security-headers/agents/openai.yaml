@@ -1,0 +1,5 @@
+interface:
+  display_name: "Slider Security Headers QA"
+  short_description: "HTTP security headers checks for Slider AI"
+policy:
+  allow_implicit_invocation: false

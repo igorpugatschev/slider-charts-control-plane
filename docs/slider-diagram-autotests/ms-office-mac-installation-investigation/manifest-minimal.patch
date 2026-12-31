@@ -1,0 +1,21 @@
+--- original/manifest.xml
++++ candidate/manifest.xml
+@@ -19,9 +19,6 @@
+ 	<IconUrl DefaultValue="https://localhost:49252/assets/icons/icon-64.png" />
+ 	<HighResolutionIconUrl DefaultValue="https://localhost:49252/assets/icons/icon-64.png" />
+ 	<SupportUrl DefaultValue="https://diagram.slider-ai.ru/" />
+-	<AppDomains>
+-		<!-- <AppDomain>https://slider-ai.ru</AppDomain> -->
+-	</AppDomains>
+ 	<Hosts>
+ 		<Host Name="Presentation" />
+ 		<Host Name="Workbook" />
+@@ -33,7 +30,7 @@
+ 		</Sets>
+ 	</Requirements> -->
+ 	<DefaultSettings>
+-		<SourceLocation DefaultValue="https://localhost:49252/controls.html" />
++		<SourceLocation DefaultValue="https://localhost:49252/commands.html" />
+ 	</DefaultSettings>
+ 	<Permissions>ReadWriteDocument</Permissions>
+ 	<VersionOverrides xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="VersionOverridesV1_0">

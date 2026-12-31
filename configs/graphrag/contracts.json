@@ -1,0 +1,35 @@
+{
+  "revisions": {
+    "core":"c1b92271a202cc231f3f124da51c7a141ce2d211",
+    "ms-office":"90a73c2cebaad6d381ab06164756bf6781a28165",
+    "office-js":"73402d20bc7c50c72a121f7b81a04c9298ab1b2f",
+    "server":"995467501831ff14f4f3f6065f095e4a7f8d3143",
+    "installers":"e86f68b32c8be567a5d03d1647a949a547916f29"
+  },
+  "contracts":[
+    {"id":"webview","scope":"Windows VSTO: отправка команды WebView2","ends":[
+      ["core","src/ms-office-specific/officeMediator.ts",".postCommand()",180,184,"window.chrome.webview.postMessage(JSON.stringify(command))"],
+      ["ms-office","PowerPointAddIn4.ChartEditor/Service/WebCommunicationService.cs",".SetWebView()",36,39,"webview.WebMessageReceived += OnMessageReceived"]
+    ]},
+    {"id":"webview-response","scope":"Windows VSTO: обратное сообщение WebView2","ends":[
+      ["ms-office","PowerPointAddIn4.ChartEditor/Service/WebCommunicationService.cs",".Internal_SendToBrowser()",208,212,"_webView.PostWebMessageAsJson(JsonConvert.SerializeObject(message))"],
+      ["core","src/ms-office-specific/officeMediator.ts",".constructor()",74,75,"window.chrome.webview.addEventListener('message', this.webviewMessageHandler)"]
+    ]},
+    {"id":"rpc","scope":"Office.js: запрос RPC канала редактора","ends":[
+      ["core","src/ms-office-specific/rpcClient.ts",".request()",41,46,"type: 'rpc.request'"],
+      ["office-js","src/common/communication/dialog/rpcServer.ts",".listenBroadcast()",47,56,"message.type !== 'rpc.request'"]
+    ]},
+    {"id":"office-ws","scope":"Office.js: порт локального сервера","ends":[
+      ["office-js","src/common/constants.ts","LOCAL_SERVER_PORT_WS",2,2,"LOCAL_SERVER_PORT_WS = 49253;"],
+      ["server","src/common/constants.ts","LOCAL_SERVER_PORT_WS",2,2,"LOCAL_SERVER_PORT_WS = 49253;"]
+    ]},
+    {"id":"core-ws","scope":"Core вне Р-7: порт локального сервера","ends":[
+      ["core","src/constants/server.ts","LOCAL_SERVER_PORT_WS",2,2,"process.env.IS_R7 ? 49255 : 49253;"],
+      ["server","src/common/constants.ts","LOCAL_SERVER_PORT_WS",2,2,"LOCAL_SERVER_PORT_WS = 49253;"]
+    ]},
+    {"id":"build-server","scope":"Сборка при SERVER_PROJECT, указывающем на этот Server","ends":[
+      ["installers","scripts/js/build_server.js","main()",39,58,"runNpm(serverProject, 'build-server')"],
+      ["server","package.json","build-server",10,10,"\"build-server\": \"rslib build\""]
+    ]}
+  ]
+}

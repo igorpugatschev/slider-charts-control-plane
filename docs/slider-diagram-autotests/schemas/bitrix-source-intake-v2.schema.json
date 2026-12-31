@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://slider-diagram.local/schemas/bitrix-source-intake-v2.schema.json",
+  "title": "Bitrix source intake manifest v2",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["schemaVersion", "contract", "rootTaskId", "portal", "status", "inventoryStatus", "requirementsReadiness", "runId", "generatedAt", "sources", "tasks", "edges", "gaps", "contentGaps"],
+  "properties": {
+    "schemaVersion": {"const": 2},
+    "contract": {"const": "bitrix-source-intake-v2"},
+    "rootTaskId": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+    "portal": {"type": "string", "format": "uri"},
+    "status": {"enum": ["COLLECTED", "PARTIAL"]},
+    "inventoryStatus": {"enum": ["COLLECTED", "PARTIAL"]},
+    "requirementsReadiness": {"const": "NOT_ASSESSED"},
+    "runId": {"type": "string", "format": "uuid"},
+    "generatedAt": {"type": "string", "format": "date-time"},
+    "collectionContract": {"const": "bitrix-ajax-graph-v1"},
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["sourceId", "kind", "required", "provenance", "metadataSha256", "contentSha256", "materialization"],
+        "properties": {
+          "sourceId": {"type": "string", "minLength": 3, "maxLength": 512},
+          "kind": {
+            "enum": [
+              "BITRIX_TASK",
+              "BITRIX_TASK_DESCRIPTION",
+              "BITRIX_MESSAGE",
+              "BITRIX_ATTACHMENT",
+              "BITRIX_MESSAGE_ATTACHMENT",
+              "WIKI_PAGE",
+              "FIGMA_FILE",
+              "FIGMA_NODE",
+              "EXTERNAL_URL"
+            ]
+          },
+          "required": {"type": "boolean"},
+          "provenance": {"type": "object", "additionalProperties": true},
+          "metadataSha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "contentSha256": {"type": ["string", "null"], "pattern": "^[a-f0-9]{64}$"},
+          "materialization": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["status"],
+            "properties": {
+              "status": {
+                "enum": [
+                  "NOT_REQUESTED",
+                  "DISCOVERED",
+                  "MATERIALIZED",
+                  "ACCESS_DENIED",
+                  "AUTH_REQUIRED",
+                  "NOT_FOUND",
+                  "TOO_LARGE",
+                  "MIME_MISMATCH",
+                  "SIGNATURE_MISMATCH",
+                  "UNSUPPORTED",
+                  "REDIRECT_BLOCKED",
+                  "PATH_BLOCKED",
+                  "DOWNLOAD_FAILED"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

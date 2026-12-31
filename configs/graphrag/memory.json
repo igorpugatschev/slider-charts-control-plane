@@ -1,0 +1,133 @@
+[
+  {
+    "task":"28670","feature":"pivot-lines","platform":"Windows","distribution":null,
+    "product":"Р-7","build":"98874","date":"2026-12-21",
+    "blobs":{"docs/qa/28670-29052-windows-final.md":"25e2d9ff007793d6ea0b9cb31aff16d46d7b4aa9"},
+    "records":[
+      {"id":"P-28670-08","kind":"observation","status":"FAIL","hosts":["Таблицы","Презентации"],"run":"1797857379473/1797857437987","path":"docs/qa/28670-29052-windows-final.md","basis":"итог A равен 44 вместо 40,04","requirement":"Пропорции сводной диаграммы совпадают с Excel, сообщение 1051578","data":"Р‑7 Таблицы, ValuesColumns!A3:G12, суммы Sales и Units"}
+    ]
+  },
+  {
+    "task":"28670","feature":"pivot-lines","platform":"Windows","distribution":null,
+    "product":"MS Office","build":"98872","date":"2026-12-21",
+    "blobs":{"docs/bugs/28670-windows-percent.md":"3e6bfe846934ae126153929c6af1e04363b2cff4"},
+    "records":[
+      {"id":"P-28670-08","kind":"observation","status":"FAIL","hosts":["Excel","PowerPoint"],"run":"1797854349924/1797854322840","path":"docs/bugs/28670-windows-percent.md","basis":"| A | 40,04 | 44 |","requirement":"Пропорции сводной диаграммы совпадают с Excel, сообщение 1051578","data":"03_percent.xlsx, ValuesColumns, Sales и Units, гистограмма с накоплением"}
+    ]
+  },
+  {
+    "task":"28670","feature":"pivot-lines","platform":"macOS","distribution":null,
+    "product":"MS Office","build":"98876","date":"2026-12-21",
+    "blobs":{"docs/qa/28670-29052-mac-98876-stage2.md":"eeec21fba3c352432c573c8af831f782d0cd2fa2"},
+    "records":[
+      {"id":"P-28670-01","kind":"observation","status":"FAIL","hosts":["Excel","PowerPoint"],"run":"98876-stage2","path":"docs/qa/28670-29052-mac-98876-stage2.md","basis":"В каждом хосте на 17 типах отсутствует","requirement":"Выбор сводной на поддерживаемых типах","data":"Открытая книга Excel, ValuesColumns!C4:I13 и D8"},
+      {"id":"P-28670-02","kind":"observation","status":"FAIL","hosts":["Excel"],"run":"98876-stage2","path":"docs/qa/28670-29052-mac-98876-stage2.md","basis":"список сводных отсутствовал, D8 отклонена","requirement":"Список сводных для закрытого источника","data":"Закрытая копия Excel, оба листа"}
+    ]
+  },
+  {
+    "task":"29052","feature":"pivot-lines","platform":"macOS","distribution":null,
+    "product":"MS Office","build":"98876","date":"2026-12-21",
+    "blobs":{"docs/qa/28670-29052-mac-98876-stage2.md":"eeec21fba3c352432c573c8af831f782d0cd2fa2"},
+    "records":[
+      {"id":"L-29052-01","kind":"observation","status":"FAIL","hosts":["Excel","PowerPoint"],"run":"98876-stage2","path":"docs/qa/28670-29052-mac-98876-stage2.md","basis":"сохранённых сокращённых диаграмм остались все четыре исходных ID","requirement":"Полностью удалить линию E","data":"A–E, скрытие и удаление F, дробная X"},
+      {"id":"L-29052-02","kind":"observation","status":"FAIL","hosts":["Excel","PowerPoint"],"run":"98876-stage2","path":"docs/qa/28670-29052-mac-98876-stage2.md","basis":"возврате F снова появились E и 80","requirement":"Уровень 80 удалён","data":"A–E, уровни 20 и 80"},
+      {"id":"L-29052-03","kind":"observation","status":"FAIL","hosts":["Excel"],"run":"98876-stage2","path":"docs/qa/28670-29052-mac-98876-stage2.md","basis":"содержит X=3,0014253578113865","requirement":"Вне оси нельзя создать линию","data":"График, правая граница 3"},
+      {"id":"L-29052-04","kind":"observation","status":"FAIL","hosts":["Excel","PowerPoint"],"run":"98876-stage2","path":"docs/qa/28670-29052-mac-98876-stage2.md","basis":"возврате F снова появились E и 80","requirement":"После открытия и расширения линии не возвращаются","data":"Скрыть F, сохранить, открыть, вернуть F"}
+    ]
+  },
+  {
+    "task":"28670","feature":"pivot-lines","platform":"Windows","distribution":null,
+    "product":"Р-7","build":"98874","date":"2026-12-21",
+    "blobs":{"docs/qa/28670-29052-windows-stage3.md":"e10c1e4356da230729b2fd293a7f20feedbf3c3a"},
+    "records":[
+      {"id":"X-28670-29052-01","kind":"observation","status":"PASS","hosts":["Таблицы","Презентации"],"run":"1797850630553/1797850719247","path":"docs/qa/28670-29052-windows-stage3.md","basis":"фильтра D не вернулась. Нижний отступ 45,333 пикселя совпал с контролем.","requirement":"Фильтр удаляет D без возврата и лишнего отступа","data":"Закрытая книга Р‑7, ValuesColumns, East"}
+    ]
+  },
+  {
+    "task":"29052","feature":"pivot-lines","platform":"Windows","distribution":null,
+    "product":"Р-7","build":"98874","date":"2026-12-21",
+    "blobs":{"docs/qa/28670-29052-windows-stage3.md":"e10c1e4356da230729b2fd293a7f20feedbf3c3a"},
+    "records":[
+      {"id":"L-29052-04","kind":"observation","status":"PASS","hosts":["Таблицы","Презентации"],"run":"29052/third","path":"docs/qa/28670-29052-windows-stage3.md","basis":"открытии обоих типов получили A–E, 23, B и уровень 20","requirement":"После возврата E и повторного открытия нет лишних линий","data":"Скрытие E, возврат, B=23, Ctrl+S. Только модели."}
+    ]
+  },
+  {
+    "task":"29052","feature":"pivot-lines","platform":"Windows","distribution":null,
+    "product":"MS Office","build":"98872","date":"2026-12-21",
+    "blobs":{"docs/qa/28670-29052-windows-stage3.md":"e10c1e4356da230729b2fd293a7f20feedbf3c3a"},
+    "records":[
+      {"id":"L-29052-04","kind":"observation","status":"PASS","hosts":["Excel","PowerPoint"],"run":"29052/third","path":"docs/qa/28670-29052-windows-stage3.md","basis":"открытия остались только B и 20","requirement":"После возврата E и повторного открытия нет лишних линий","data":"Скрытие E, возврат, B=23. Только модели."}
+    ]
+  },
+  {
+    "task":"29168","feature":"conditional-formatting","platform":"Windows","distribution":null,
+    "product":"Р-7","build":"98846","date":"2026-12-18",
+    "blobs":{
+      "docs/qa/29168-r7.md":"8b4cba57774b1e3bfb191f01e444471bbbe68aa5",
+      "docs/bugs/29168-cf.md":"31b6804315785554300a229eec35cb682a34ec85"
+    },
+    "records":[
+      {"id":"CF-29168-01","kind":"observation","status":"PASS","hosts":["Презентации"],"run":"1797571618059","path":"docs/qa/29168-r7.md","basis":"CF-29168-01","requirement":"Фон обновляется сразу после удаления локального правила","data":"B2:E2 = 10, 8, 3, 11"},
+      {"id":"R7-CF-01","kind":"observation","status":"FAIL","hosts":["Презентации","Таблицы"],"run":"29168-cf","path":"docs/bugs/29168-cf.md","basis":"R7-CF-01","requirement":"Импорт без дублирования правил","data":"B2:B4"},
+      {"id":"R7-CF-02","kind":"observation","status":"FAIL","hosts":["Презентации","Таблицы"],"run":"29168-cf","path":"docs/bugs/29168-cf.md","basis":"R7-CF-02","requirement":"Цвет промежуточной точки совпадает с книгой","data":"H3"}
+    ]
+  },
+  {
+    "task":"29052","feature":"pivot-lines","platform":"macOS","distribution":null,
+    "product":"MS Office","build":"98876","date":"2026-12-21",
+    "blobs":{"docs/qa/28670-29052-mac-98876.md":"eb236abce90d7eb60651c2ce0b5a96d6c6dc583c"},
+    "records":[
+      {"id":"L-29052-01","kind":"observation","status":"FAIL","hosts":["PowerPoint"],"run":"qa98876","path":"docs/qa/28670-29052-mac-98876.md","basis":"скрытие H и G оставляет объект вне диапазона в документе","requirement":"Удалить линию за пределами категорий","data":"Семь категорий, скрытие H и G"},
+      {"id":"L-29052-02","kind":"observation","status":"FAIL","hosts":["PowerPoint"],"run":"qa98876","path":"docs/qa/28670-29052-mac-98876.md","basis":"уровень 433 исчезает визуально и возвращается при расширении","requirement":"Удалить уровень за пределами шкалы","data":"111 и 433"},
+      {"id":"L-29052-03","kind":"observation","status":"FAIL","hosts":["PowerPoint"],"run":"qa98876","path":"docs/qa/28670-29052-mac-98876.md","basis":"команда за краем создаёт отступ и невидимый объект","requirement":"За краем оси нельзя создать линию","data":"Стандартные семь категорий"},
+      {"id":"L-29052-04","kind":"observation","status":"FAIL","hosts":["PowerPoint"],"run":"qa98876","path":"docs/qa/28670-29052-mac-98876.md","basis":"закрытие и открытие файла не устраняют возврат двух объектов на новых данных","requirement":"Удалённые линии не возвращаются","data":"Скрыть H, удалить G и F, открыть, G2=4, H2=600"}
+    ]
+  },
+  {
+    "task":"29052","feature":"pivot-lines","platform":"Windows","distribution":null,
+    "product":"MS Office","build":"98872","date":"2026-12-21",
+    "blobs":{"docs/qa/28670-29052-windows-stage2.md":"6bea1b7df8fc5cfed02a9ae6de0b0ef183f340d2"},
+    "records":[
+      {"id":"L-29052-01","kind":"observation","status":"PASS","hosts":["Excel","PowerPoint"],"run":"29052/next","path":"docs/qa/28670-29052-windows-stage2.md","basis":"получены A–D, B и уровень 20","requirement":"После скрытия и удаления E в модели остаётся B","data":"A–E, столбчатая и график, контроллер"},
+      {"id":"L-29052-02","kind":"observation","status":"PASS","hosts":["Excel","PowerPoint"],"run":"29052/next","path":"docs/qa/28670-29052-windows-stage2.md","basis":"до 75, у графика со 100 до 40","requirement":"После сокращения остаётся уровень 20","data":"20 и 80, столбчатая и график"},
+      {"id":"L-29052-03","kind":"observation","status":"PASS","hosts":["Excel","PowerPoint"],"run":"29052/next","path":"docs/qa/28670-29052-windows-stage2.md","basis":"заблокирована с обеих сторон","requirement":"За краем оси кнопка недоступна, в центре создаёт линию","data":"Один пиксель снаружи, A–E; сам край не оценивался"}
+    ]
+  },
+  {
+    "task":"29052","feature":"pivot-lines","platform":"Windows","distribution":null,
+    "product":"Р-7","build":"98874","date":"2026-12-21",
+    "blobs":{"docs/qa/28670-29052-windows-stage2.md":"6bea1b7df8fc5cfed02a9ae6de0b0ef183f340d2"},
+    "records":[
+      {"id":"L-29052-01","kind":"observation","status":"PASS","hosts":["Таблицы","Презентации"],"run":"29052/next","path":"docs/qa/28670-29052-windows-stage2.md","basis":"получены A–D, B и уровень 20","requirement":"После скрытия и удаления E в модели остаётся B","data":"A–E, столбчатая и график, контроллер"},
+      {"id":"L-29052-02","kind":"observation","status":"PASS","hosts":["Таблицы","Презентации"],"run":"29052/next","path":"docs/qa/28670-29052-windows-stage2.md","basis":"до 75, у графика со 100 до 40","requirement":"После сокращения остаётся уровень 20","data":"20 и 80, столбчатая и график"},
+      {"id":"L-29052-03","kind":"observation","status":"PASS","hosts":["Таблицы","Презентации"],"run":"29052/next","path":"docs/qa/28670-29052-windows-stage2.md","basis":"заблокирована с обеих сторон","requirement":"За краем оси кнопка недоступна, в центре создаёт линию","data":"Один пиксель снаружи, A–E; сам край не оценивался"}
+    ]
+  },
+  {
+    "task":"28670","feature":"pivot-lines","platform":"macOS","distribution":null,
+    "product":"MS Office","build":"98876","date":"2026-12-21",
+    "blobs":{"docs/qa/28670-29052-mac-98876.md":"eb236abce90d7eb60651c2ce0b5a96d6c6dc583c"},
+    "records":[
+      {"id":"P-28670-01","kind":"observation","status":"FAIL","hosts":["PowerPoint"],"run":"qa98876","path":"docs/qa/28670-29052-mac-98876.md","basis":"Нет выбора режима, одна ячейка отклоняется","requirement":"Выбор режима для таблицы, автоматическая связь для ячейки","data":"Excel → PowerPoint, ValuesRows"},
+      {"id":"P-28670-02","kind":"observation","status":"FAIL","hosts":["PowerPoint"],"run":"qa98876","path":"docs/qa/28670-29052-mac-98876.md","basis":"Нет списка и выбора режима, одна ячейка отклоняется","requirement":"Список сводных в предпросмотре","data":"Закрытая копия Excel, ValuesColumns"}
+    ]
+  },
+  {
+    "task":"28670","feature":"pivot-lines","platform":"Windows","distribution":null,
+    "product":"MS Office","build":"98872","date":"2026-12-21",
+    "blobs":{"docs/qa/28670-29052-windows-stage2.md":"6bea1b7df8fc5cfed02a9ae6de0b0ef183f340d2"},
+    "records":[
+      {"id":"P-28670-01","kind":"observation","status":"PASS","hosts":["Excel","PowerPoint"],"run":"28670/next","path":"docs/qa/28670-29052-windows-stage2.md","basis":"подключила весь `C4:I13` без запроса","requirement":"Автоматический импорт сводной из открытой книги по ячейке","data":"Excel ValuesColumns!D8, контроллер"},
+      {"id":"P-28670-02","kind":"observation","status":"PASS","hosts":["Excel","PowerPoint"],"run":"28670/next","path":"docs/qa/28670-29052-windows-stage2.md","basis":"сводной из списка и подтверждение «Как сводную таблицу»","requirement":"Выбор сводной в предпросмотре","data":"Закрытая книга Excel, обе раскладки, запуск через контроллер"},
+      {"id":"X-28670-29052-01","kind":"observation","status":"PASS","hosts":["Excel","PowerPoint"],"run":"28670/next","path":"docs/qa/28670-29052-windows-stage2.md","basis":"линий B и D осталась B","requirement":"После фильтра D удаляется без возврата","data":"ValuesColumns, East и сброс фильтра, контроллер"}
+    ]
+  },
+  {
+    "task":"28670","feature":"pivot-lines","platform":"Windows","distribution":null,
+    "product":"Р-7","build":"98874","date":"2026-12-21",
+    "blobs":{"docs/qa/28670-29052-windows-stage2.md":"6bea1b7df8fc5cfed02a9ae6de0b0ef183f340d2"},
+    "records":[
+      {"id":"P-28670-02","kind":"observation","status":"PASS","hosts":["Таблицы","Презентации"],"run":"28670/next","path":"docs/qa/28670-29052-windows-stage2.md","basis":"В Таблицах проверены обе раскладки с теми же результатами","requirement":"Выбор сводной в предпросмотре","data":"Закрытая книга Р‑7, ValuesColumns и ValuesRows, контроллер"}
+    ]
+  }
+]

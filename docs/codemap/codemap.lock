@@ -1,0 +1,9 @@
+{
+  "name": "slider-charts-control-plane",
+  "model_sha256": "d2669dde8ab2732f26853b417d224a188badd3b560a9a3ab4434648ab3dbfac9",
+  "target_commit": "4f2af26",
+  "target_branch": "main",
+  "target_dirty": true,
+  "generated_at": "2026-12-22T06:30:09+00:00",
+  "total_files": 606
+}

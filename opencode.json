@@ -1,0 +1,55 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "agents/slider-diagram-autotests/opencode-qa-sdet.md",
+    "agents/slider-diagram-autotests/graphify-first.md"
+  ],
+  "experimental": {
+    "todo": true
+  },
+  "mcp": {
+    "servers": {
+      "java-deps": {
+        "type": "remote",
+        "url": "http://127.0.0.1:3134/mcp",
+        "disabled": true
+      },
+      "graphify": {
+        "type": "local",
+        "protocol": "legacy",
+        "command": [
+          "node",
+          "./scripts/run-graphify-mcp.mjs"
+        ],
+        "disabled": false,
+        "timeout": {
+          "startup": 240000,
+          "catalog": 240000,
+          "execution": 240000
+        }
+      },
+      "playwright": {
+        "type": "local",
+        "command": [
+          "node",
+          "./scripts/run-playwright-mcp.mjs"
+        ],
+        "disabled": false,
+        "timeout": {
+          "startup": 240000,
+          "catalog": 240000,
+          "execution": 240000
+        }
+      },
+      "gitlab": {
+        "type": "remote",
+        "url": "https://mcp.example.internal/gitlab",
+        "disabled": false,
+        "oauth": false,
+        "headers": {
+          "Authorization": "Bearer {file:.opencode/gitlab-token}"
+        }
+      }
+    }
+  }
+}

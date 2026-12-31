@@ -1,0 +1,130 @@
+{
+  "excluded_directories": [
+    ".git",
+    "node_modules",
+    ".reports",
+    "docs/codemap"
+  ],
+  "fingerprint_algorithm": "sha256-path-content-v1",
+  "generated_from": "62fcb3cb583fe9c1232ee64f9c3c07fa08c3b10d",
+  "included_path_count": 87,
+  "included_paths_sha256": "10831a3cbad47faa2c5223aefbeac9c51ad6623224356b62c12f9bc7008b3644",
+  "module_fingerprints": {
+    "adapter": {
+      "paths": [
+        "templates/project-adapter/project-profile.yaml"
+      ],
+      "sha256": "2b19e1b04bcd7561e93542e0546c95e3468c0d1d49c7ed4f302b3e624df4d302"
+    },
+    "docs": {
+      "paths": [
+        "AGENTS.md",
+        "README.md",
+        "docs/codex-installation-and-usage.md",
+        "docs/source-intelligence.md"
+      ],
+      "sha256": "d6abbcf4a5d28f1e9c54d1f984f3003454d7b6522e09f2bfd119f7c90899dd53"
+    },
+    "knowledge": {
+      "paths": [
+        "knowledge/qa-methodology/cards/K-COPELAND-BOUNDARY-TRIPLE.json",
+        "knowledge/qa-methodology/cards/K-COPELAND-DECISION-TABLE.json",
+        "knowledge/qa-methodology/cards/K-COPELAND-DEPENDENT-DOMAIN.json",
+        "knowledge/qa-methodology/cards/K-COPELAND-EQUIVALENCE-VALID-INVALID.json",
+        "knowledge/qa-methodology/cards/K-COPELAND-PAIRWISE-SEEDS.json",
+        "knowledge/qa-methodology/cards/K-COPELAND-STATE-INVALID.json",
+        "knowledge/qa-methodology/cards/K-COPELAND-USE-CASE-VERTICAL.json",
+        "knowledge/qa-methodology/cards/K-GOOGLE-AUTOMATION-PYRAMID.json",
+        "knowledge/qa-methodology/cards/K-GOOGLE-EXPLORATORY-CHARTER.json",
+        "knowledge/qa-methodology/cards/K-GOOGLE-TEST-SIZE-RISK.json",
+        "knowledge/qa-methodology/cards/K-GOOGLE-TESTABILITY-EARLY.json",
+        "knowledge/qa-methodology/cards/K-JAIN-API-CONTRACT-BUSINESS.json",
+        "knowledge/qa-methodology/cards/K-JAIN-API-DATA-INDEPENDENCE.json",
+        "knowledge/qa-methodology/cards/K-JAIN-AUTH-VS-AUTHZ.json",
+        "knowledge/qa-methodology/cards/K-JAIN-IDEMPOTENT-RETRY.json",
+        "knowledge/qa-methodology/cards/K-JAIN-NEGATIVE-SINGLE-CAUSE.json",
+        "knowledge/qa-methodology/cards/K-JAIN-PAYLOAD-BOUNDARY.json",
+        "knowledge/qa-methodology/cards/K-KANER-BOUNDARY-ERRORS.json",
+        "knowledge/qa-methodology/cards/K-KANER-ERROR-RECOVERY.json",
+        "knowledge/qa-methodology/cards/K-KANER-METAMORPHIC-RELATION.json",
+        "knowledge/qa-methodology/cards/K-KANER-ORACLE-INDEPENDENT.json",
+        "knowledge/qa-methodology/cards/K-KANER-REGRESSION-CHANGE.json",
+        "knowledge/qa-methodology/cards/K-KANER-REPRODUCIBLE-DEFECT.json",
+        "knowledge/qa-methodology/cards/K-KHORIKOV-BUSINESS-LOGIC-PRIORITY.json",
+        "knowledge/qa-methodology/cards/K-KHORIKOV-MOCK-BOUNDARY.json",
+        "knowledge/qa-methodology/cards/K-KHORIKOV-OBSERVABLE-BEHAVIOR.json",
+        "knowledge/qa-methodology/cards/K-KHORIKOV-OUTPUT-FIRST.json",
+        "knowledge/qa-methodology/cards/K-KHORIKOV-QUALITY-ATTRIBUTES.json",
+        "knowledge/qa-methodology/cards/K-KHORIKOV-TEST-ISOLATION.json",
+        "knowledge/qa-methodology/cards/K-KHORIKOV-UNIT-ANTIPATTERNS.json",
+        "knowledge/qa-methodology/cards/K-KULIKOV-DECISION-RULES.json",
+        "knowledge/qa-methodology/cards/K-KULIKOV-EQUIVALENCE-REPRESENTATIVES.json",
+        "knowledge/qa-methodology/cards/K-KULIKOV-EXPECTED-RESULT.json",
+        "knowledge/qa-methodology/cards/K-KULIKOV-INVALID-CLASS.json",
+        "knowledge/qa-methodology/cards/K-KULIKOV-REGRESSION-RISK.json",
+        "knowledge/qa-methodology/cards/K-KULIKOV-STATE-SEQUENCE.json",
+        "knowledge/qa-methodology/cards/K-MOHAN-CFR-PER-FEATURE.json",
+        "knowledge/qa-methodology/cards/K-MOHAN-DATA-END-TO-END.json",
+        "knowledge/qa-methodology/cards/K-MOHAN-EXPLORATORY-LAYER-SLICE.json",
+        "knowledge/qa-methodology/cards/K-MOHAN-FASTEST-SUFFICIENT-LAYER.json",
+        "knowledge/qa-methodology/cards/K-MOHAN-FRONTEND-VISUAL-LAYERS.json",
+        "knowledge/qa-methodology/cards/K-MOHAN-SERVICE-CONTRACT.json",
+        "knowledge/qa-methodology/cards/K-SAVIN-BROWSER-ENVIRONMENT.json",
+        "knowledge/qa-methodology/cards/K-SAVIN-EXPECTED-ACTUAL.json",
+        "knowledge/qa-methodology/cards/K-SAVIN-NEGATIVE-USER-ACTION.json",
+        "knowledge/qa-methodology/cards/K-SAVIN-REPRO-STEPS.json",
+        "knowledge/qa-methodology/cards/K-SAVIN-SEVERITY-PRIORITY.json",
+        "knowledge/qa-methodology/cards/K-TANG-ASYNC-CONVERGENCE.json",
+        "knowledge/qa-methodology/cards/K-TANG-E2E-USER-RESULT.json",
+        "knowledge/qa-methodology/cards/K-TANG-INTERACTION-REACHABILITY.json",
+        "knowledge/qa-methodology/cards/K-TANG-KEYBOARD-FOCUS-PATH.json",
+        "knowledge/qa-methodology/cards/K-TANG-MOCK-LIMIT.json",
+        "knowledge/qa-methodology/cards/K-TANG-RESPONSIVE-RISK-SLICE.json",
+        "knowledge/qa-methodology/cards/K-TANG-STATE-INTEGRATION.json",
+        "knowledge/qa-methodology/cards/K-TANG-TEST-DATA-ISOLATION.json",
+        "knowledge/qa-methodology/cards/K-TANG-VISUAL-STABLE-PROPERTIES.json",
+        "knowledge/qa-methodology/conflicts.json",
+        "knowledge/qa-methodology/evaluation-corpus.json",
+        "knowledge/qa-methodology/extensions/think-cell/README.md",
+        "knowledge/qa-methodology/extensions/think-cell/behavior-catalog.json",
+        "knowledge/qa-methodology/extensions/think-cell/evaluation-corpus.json",
+        "knowledge/qa-methodology/extensions/think-cell/sources.json",
+        "knowledge/qa-methodology/source-manifest.json",
+        "knowledge/qa-methodology/sources.json",
+        "knowledge/qa-methodology/taxonomy.json"
+      ],
+      "sha256": "971648df2e80a2d41637955ad1f9b73b333bb965294e6c125db95963161ffab4"
+    },
+    "plugin": {
+      "paths": [
+        ".codex-plugin/plugin.json"
+      ],
+      "sha256": "889941e5b43baf68454ab86587f822ac19f9d7db86b63f96654e234dfd4b595f"
+    },
+    "scripts": {
+      "paths": [
+        "scripts/check-codemap.mjs",
+        "scripts/export-from-codexcli.mjs",
+        "scripts/install.mjs",
+        "scripts/normalize-line-endings.mjs",
+        "scripts/test-install.mjs",
+        "scripts/test-retrieval.mjs",
+        "scripts/validate.mjs"
+      ],
+      "sha256": "11a81af244c6aa6d5d3b28b252a111396d1713201dd9e5b532955bc3424bce5c"
+    },
+    "skill": {
+      "paths": [
+        "skills/qa-test-design/SKILL.md",
+        "skills/qa-test-design/agents/openai.yaml",
+        "skills/qa-test-design/references/oracle-evidence.md",
+        "skills/qa-test-design/references/source-intelligence-context.md",
+        "skills/qa-test-design/references/test-design-models.md",
+        "skills/qa-test-design/references/test-pyramid.md"
+      ],
+      "sha256": "8c09076bb8c8ecc3189cf0a79b14b9c6e277ed8fae01fdf66709d7d6c4ead3f9"
+    }
+  },
+  "schema_version": 1,
+  "working_snapshot": true
+}

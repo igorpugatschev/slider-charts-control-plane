@@ -1,0 +1,521 @@
+{
+  "name": "slider-charts-control-plane",
+  "title": "Управление QA/SDET SliderDiagram Desktop",
+  "target": ".",
+  "summary": "Правила, рабочие циклы, методология и инструменты управления автотестами SliderDiagram для Р-7 Офис.",
+  "nodes": [
+    {
+      "id": "graphrag",
+      "title": "Поиск по задаче и анализ влияния",
+      "kind": "tooling",
+      "role": "primary",
+      "paths": [
+        "scripts/graphrag.mjs",
+        "scripts/graphrag",
+        "configs/graphrag",
+        "docs/slider-diagram-autotests/graphrag.md",
+        "scripts/tests/graphify/graphrag.test.mjs"
+      ],
+      "note": "Подборка из Git и локальных графов. Проверки: scripts/tests/graphify."
+    },
+    {
+      "id": "qa-knowledge",
+      "title": "Поиск по памяти QA",
+      "kind": "tooling",
+      "role": "primary",
+      "paths": [
+        "scripts/qa-knowledge.mjs",
+        "scripts/qa-knowledge",
+        "scripts/tests/qa-knowledge",
+        "docs/slider-diagram-autotests/qa-knowledge.md"
+      ],
+      "note": "CLI и MCP читают указатели на страницы функций, тесты и локальные этапы."
+    },
+    {
+      "id": "governance",
+      "title": "Правила проекта",
+      "kind": "policy",
+      "role": "primary",
+      "paths": [
+        "AGENTS.md",
+        "QA-LAUNCH.md"
+      ],
+      "note": "Задаёт границы и QA-flow списка: исходники, контекст, платформы, согласование очереди, последовательные проверки и отдельные вердикты."
+    },
+    {
+      "id": "desktop-agents",
+      "title": "Агенты SliderDiagram",
+      "kind": "agents",
+      "role": "primary",
+      "paths": [
+        "agents/slider-diagram-autotests"
+      ],
+      "note": "Описывает непрерывные циклы анализа, тестирования и передачи результатов."
+    },
+    {
+      "id": "qa-methodology",
+      "title": "Методология QA",
+      "kind": "skills",
+      "role": "primary",
+      "paths": [
+        "qa-agent-methodology"
+      ],
+      "note": "Хранит переносимую базу тест-дизайна и навык qa-test-design."
+    },
+    {
+      "id": "task-cycle",
+      "title": "Цикл desktop-задачи",
+      "kind": "tooling",
+      "role": "primary",
+      "paths": [
+        "scripts/desktop-qa"
+      ],
+      "note": "Проверяет состояние задачи, пакет надстройки и запуск существующих тестов."
+    },
+    {
+      "id": "hooks",
+      "title": "Защитные проверки",
+      "kind": "tooling",
+      "role": "primary",
+      "paths": [
+        "scripts/codex-hooks"
+      ],
+      "note": "Проверяет контекст, зоны записи, секреты и готовность этапа к фиксации."
+    },
+    {
+      "id": "converter-kit",
+      "title": "Инструменты QA fixtures",
+      "kind": "tooling",
+      "role": "secondary",
+      "paths": [
+        "scripts/charts-autotests"
+      ],
+      "note": "Собирает QA-презентацию с исходными Р-7 OLE, проверяет OPC relationships и читает независимый Excel oracle."
+    },
+    {
+      "id": "context",
+      "title": "Контекстные материалы",
+      "kind": "config",
+      "role": "primary",
+      "paths": [
+        ".context-artifacts.json"
+      ],
+      "note": "Пути и связи проверяются по текущей ревизии проекта."
+    },
+    {
+      "id": "desktop-docs",
+      "title": "Документация desktop QA",
+      "kind": "docs",
+      "role": "primary",
+      "paths": [
+        "docs/slider-diagram-autotests"
+      ],
+      "note": "Связывает рабочие инструкции, исследования и решения проекта."
+    },
+    {
+      "id": "workspace-config",
+      "title": "Конфигурация рабочей зоны",
+      "kind": "config",
+      "role": "primary",
+      "paths": [
+        "configs"
+      ],
+      "note": "Хранит настройки локальных проверок и маршрутов инструментов."
+    },
+    {
+      "id": "codemap",
+      "title": "Генераторы карты репозитория",
+      "kind": "tooling",
+      "role": "primary",
+      "paths": [
+        "tools/codemap",
+        "scripts/generate-codemap.mjs"
+      ],
+      "note": "Содержит курируемую модель и генераторы карты репозитория."
+    },
+    {
+      "id": "markdown-graph",
+      "title": "Граф ссылок Markdown",
+      "kind": "tooling",
+      "role": "secondary",
+      "paths": [
+        "scripts/codemap"
+      ],
+      "note": "Извлекает подтверждённые ссылки между документами для существующего генератора."
+    },
+    {
+      "id": "control-tests",
+      "title": "Тесты управляющего слоя",
+      "kind": "code",
+      "role": "secondary",
+      "paths": [
+        "scripts/tests"
+      ],
+      "note": "Проверяет ограничения и поведение управляющих скриптов."
+    },
+    {
+      "id": "subagents",
+      "title": "Делегирование субагентам",
+      "kind": "skills",
+      "role": "secondary",
+      "paths": [
+        "agents/subagent-orchestrator"
+      ],
+      "note": "Координирует встроенных субагентов; внешние API не используются."
+    },
+    {
+      "id": "dot-skills",
+      "title": "Локальный каталог навыков",
+      "kind": "local",
+      "role": "secondary",
+      "paths": [
+        ".agents/skills"
+      ],
+      "count": false,
+      "note": "Содержит навигацию по локальному dot-каталогу, учитываемому отдельным контекстным артефактом."
+    },
+    {
+      "id": "project-status",
+      "title": "Статус проекта",
+      "kind": "docs",
+      "role": "secondary",
+      "paths": [
+        "PROJECT_STATUS.md"
+      ],
+      "note": "Фиксирует проверенный прогресс и следующий шаг разработки."
+    },
+    {
+      "id": "mac-ms-installation-poc",
+      "title": "Эксперимент установки MS Office Mac",
+      "kind": "scripts",
+      "role": "primary",
+      "paths": [
+        "docs/slider-diagram-autotests/ms-office-mac-installation-investigation/build-experimental-package.py",
+        "docs/slider-diagram-autotests/ms-office-mac-installation-investigation/poc-preinstall.zsh",
+        "docs/slider-diagram-autotests/ms-office-mac-installation-investigation/poc-postinstall.zsh",
+        "docs/slider-diagram-autotests/ms-office-mac-installation-investigation/poc-rollback.zsh",
+        "docs/slider-diagram-autotests/ms-office-mac-installation-investigation/test_experimental_package.py",
+        "docs/slider-diagram-autotests/ms-office-mac-installation-investigation/candidate-server.entitlements.plist",
+        "docs/slider-diagram-autotests/ms-office-mac-installation-investigation/manifest-minimal.patch"
+      ],
+      "note": "Ручной CLI build(original,output) из developer-changes.md создаёт отдельный диагностический pkg; patch_manifest проверяет exact SHA. Потребляет три poc zsh шаблона; влияет только на PoC prefix/label при явной установке. test_experimental_package.py:8 pure guards; installer/server runtime описан отдельно, vendor release не принят."
+    },
+    {
+      "id": "graphify",
+      "title": "Локальный Graphify",
+      "kind": "tooling",
+      "role": "primary",
+      "paths": [
+        "scripts/graphify",
+        "scripts/graphify-workspace.mjs",
+        "scripts/graphify_extract.py",
+        "scripts/graphify_integrity.py",
+        "scripts/graphify_bindings.py",
+        "scripts/graphify_identity.py",
+        "scripts/graphify_inputs.py",
+        "scripts/graphify_context.py",
+        "scripts/graphify_mcp.py",
+        "scripts/graphify-overlay.mjs",
+        "scripts/run-graphify-mcp.mjs",
+        "scripts/graphify-freshness-hook.mjs",
+        "scripts/graphify-mcp-proxy.mjs",
+        "scripts/graphify-query.mjs"
+      ],
+      "note": "Пути и связи проверяются по текущей ревизии проекта."
+    },
+    {
+      "id": "opencode-client",
+      "title": "OpenCode QA/SDET клиент",
+      "kind": "tooling",
+      "role": "primary",
+      "paths": [
+        "opencode.json",
+        ".opencode/plugins",
+        "scripts/opencode",
+        "scripts/run-charts-checks.mjs"
+      ],
+      "note": "Проектный MCP/instructions без model/provider/permissions. ChartsQa async pre-task и tool path gate; SDK V2 adapter передаёт callID и terminal status необязательному fail-open observer. checkPlan запускает только typecheck/lint/unit FW, без GUI. Контрактные проверки scripts/tests/opencode и scripts/tests/agent-telemetry; реальный клиент квалифицируется отдельно."
+    },
+    {
+      "id": "shared-checkout",
+      "title": "Общий checkout: реестр и CAS",
+      "kind": "tooling",
+      "role": "primary",
+      "paths": [
+        "scripts/shared-checkout",
+        "docs/shared-checkout.md"
+      ],
+      "note": "SC1/SC2: CLI и reusable workspace API, task registry/CAS под per-file leases; Git exact-path commit под git-mutate lease, byte/index checks и cancellation до commit boundary. Test-run использует revisions и cooperative generations, замечает ABA. Callers — CLI и scripts/tests/shared-checkout; repo hooks отключены только в wrapper, trusted gates запускает caller. Hard-crash coordinator требует ручной диагностики ресурса. OpenCode tool replacement ещё не активирован."
+    },
+    {
+      "id": "environment-doctor",
+      "title": "Диагностика окружения EU1",
+      "kind": "tooling",
+      "role": "primary",
+      "paths": [
+        "scripts/env"
+      ],
+      "note": "CLI snapshot/compare: безопасные metadata probes, закрытый контракт и typed gaps. Потребители — пользователь и CLI-тесты scripts/tests/env. Использует resolveLocalWorkspaces из hook config без запуска hooks; не подключает MCP и не выполняет refresh/install."
+    },
+    {
+      "id": "bitrix-context",
+      "title": "Общий контекст Bitrix",
+      "kind": "tooling",
+      "role": "primary",
+      "paths": [
+        "scripts/bitrix",
+        "scripts/bitrix-context.mjs",
+        "configs/mcp/slider-context.json",
+        "tools/bitrix-runtime"
+      ],
+      "note": "Async CLI и thin MCP для человека/Codex/OpenCode: read-only API, полный чат, граф связей, provenance и typed gaps; auth локален, inventory не равен готовым требованиям."
+    },
+    {
+      "id": "slider-context",
+      "title": "Версионная память контекста",
+      "kind": "tooling",
+      "role": "primary",
+      "paths": [
+        "scripts/slider-context"
+      ],
+      "note": "Node SQLite store, loopback service/client, runtime, intake revisions, snapshots, stages и backup. В той же транзакции формируется durable outbox; telemetry получает только storeId/eventId. Содержимое и evidence принадлежат памяти, не task-state и не telemetry."
+    },
+    {
+      "id": "agent-telemetry",
+      "title": "Необязательная телеметрия агента",
+      "kind": "tooling",
+      "role": "primary",
+      "paths": [
+        "scripts/agent-telemetry"
+      ],
+      "note": "Выключенный по умолчанию fail-open observer, локальная SQLite/WAL, строгий allowlist, одноразовый явный bind, bounded retention и доставка outbox-ссылок с ACK после telemetry commit. Не меняет QA-вердикты и не доказывает соблюдение правил."
+    }
+  ],
+  "edges": [
+    {
+      "from": "governance",
+      "to": "graphrag",
+      "label": "AGENTS.md задаёт поиск по задаче"
+    },
+    {
+      "from": "graphrag",
+      "to": "qa-knowledge",
+      "label": "memory вызывает lookup"
+    },
+    {
+      "from": "graphrag",
+      "to": "graphify",
+      "label": "inspect запускает проверку свежести"
+    },
+    {
+      "from": "graphrag",
+      "to": "bitrix-context",
+      "label": "memory читает проверенный снимок через readBundle"
+    },
+    {
+      "from": "governance",
+      "to": "qa-knowledge",
+      "label": "AGENTS.md направляет к поиску до тест-дизайна"
+    },
+    {
+      "from": "qa-knowledge",
+      "to": "slider-context",
+      "label": "lookup.mjs получает existingClient и запрашивает listStages"
+    },
+    {
+      "from": "desktop-docs",
+      "to": "shared-checkout",
+      "label": "README.md явно ссылается на руководство и CLI общего checkout"
+    },
+    {
+      "from": "control-tests",
+      "to": "shared-checkout",
+      "label": "CLI-тесты запускают cli.mjs; race-tests вызывают workspace API в child processes"
+    },
+    {
+      "from": "shared-checkout",
+      "to": "hooks",
+      "label": "cli.mjs читает writable workspace policy через loadHookConfig"
+    },
+    {
+      "from": "desktop-docs",
+      "to": "environment-doctor",
+      "label": "README.md явно ссылается на CLI doctor и руководство EU1"
+    },
+    {
+      "from": "control-tests",
+      "to": "environment-doctor",
+      "label": "scripts/tests/env/doctor.test.mjs запускает CLI snapshot/compare"
+    },
+    {
+      "from": "environment-doctor",
+      "to": "hooks",
+      "label": "probes.mjs импортирует resolveLocalWorkspaces из lib/config.js без запуска hooks"
+    },
+    {
+      "from": "governance",
+      "to": "desktop-docs",
+      "label": "закрепляет классификацию слоёв и платформ"
+    },
+    {
+      "from": "desktop-docs",
+      "to": "converter-kit",
+      "label": "ссылается на сборщик QA-файла"
+    },
+    {
+      "from": "control-tests",
+      "to": "converter-kit",
+      "label": "проверяет сборку и сохранность OLE"
+    },
+    {
+      "from": "governance",
+      "to": "desktop-agents",
+      "label": "направляет к агентскому слою"
+    },
+    {
+      "from": "governance",
+      "to": "qa-methodology",
+      "label": "требует методологию тест-дизайна"
+    },
+    {
+      "from": "desktop-agents",
+      "to": "desktop-docs",
+      "label": "ссылается на рабочие документы"
+    },
+    {
+      "from": "desktop-agents",
+      "to": "qa-methodology",
+      "label": "применяет методологию"
+    },
+    {
+      "from": "desktop-agents",
+      "to": "hooks",
+      "label": "запускает обязательные проверки"
+    },
+    {
+      "from": "hooks",
+      "to": "workspace-config",
+      "label": "читает настройки проверок"
+    },
+    {
+      "from": "desktop-docs",
+      "to": "qa-methodology",
+      "label": "ссылается на методологию"
+    },
+    {
+      "from": "codemap",
+      "to": "markdown-graph",
+      "label": "импортирует извлечение ссылок"
+    },
+    {
+      "from": "governance",
+      "to": "subagents",
+      "label": "ссылается на skill встроенных субагентов"
+    },
+    {
+      "from": "desktop-agents",
+      "to": "subagents",
+      "label": "ссылается на skill встроенных субагентов"
+    },
+    {
+      "from": "desktop-docs",
+      "to": "mac-ms-installation-poc",
+      "label": "developer-changes.md явно ссылается на build(), zsh скрипты и patch"
+    },
+    {
+      "from": "hooks",
+      "to": "graphify",
+      "label": "checkGraphify → ensureFresh: scripts/codex-hooks/run-codex-hook.js"
+    },
+    {
+      "from": "graphify",
+      "to": "workspace-config",
+      "label": "repositoryPaths читает configs/mcp/graphify.json: control-plane, автотесты и пять продуктовых графов; запросы по зависимостям задачи"
+    },
+    {
+      "from": "control-tests",
+      "to": "graphify",
+      "label": "workspace.test.mjs импортирует snapshot, paths, proxy и configure"
+    },
+    {
+      "from": "governance",
+      "to": "opencode-client",
+      "label": "AGENTS.md → opencode-qa-sdet.md: самостоятельный QA клиент"
+    },
+    {
+      "from": "opencode-client",
+      "to": "hooks",
+      "label": "charts-qa.js → pre-task runner и classifyPathAccess"
+    },
+    {
+      "from": "opencode-client",
+      "to": "graphify",
+      "label": "opencode.json → run-graphify-mcp.mjs; QA CLI → repositoryPaths/runOwnedCli"
+    },
+    {
+      "from": "control-tests",
+      "to": "opencode-client",
+      "label": "scripts/tests/opencode/client.test.mjs → createChartsHooks/checkPlan/plugin setup"
+    },
+    {
+      "from": "desktop-agents",
+      "to": "graphify",
+      "label": "skills/graphify-first расширяет source-маршрут Graphify"
+    },
+    {
+      "from": "opencode-client",
+      "to": "desktop-agents",
+      "label": "opencode.json подключает instructions агентов и discovery-зеркало .agents/skills"
+    },
+    {
+      "from": "governance",
+      "to": "bitrix-context",
+      "label": "ссылается на общий CLI вместо клиентского browser"
+    },
+    {
+      "from": "desktop-docs",
+      "to": "bitrix-context",
+      "label": "документирует CLI, auth, API и MCP явными ссылками"
+    },
+    {
+      "from": "desktop-agents",
+      "to": "bitrix-context",
+      "label": "OpenCode маршрут ссылается на тот же CLI"
+    },
+    {
+      "from": "control-tests",
+      "to": "bitrix-context",
+      "label": "импортирует и проверяет collector/API/browser/paths/CLI/MCP"
+    },
+    {
+      "from": "desktop-docs",
+      "to": "slider-context",
+      "label": "README.md ссылается на slider-context.md с командами и API памяти"
+    },
+    {
+      "from": "desktop-docs",
+      "to": "agent-telemetry",
+      "label": "README.md ссылается на agent-telemetry.md, observer и CLI"
+    },
+    {
+      "from": "opencode-client",
+      "to": "agent-telemetry",
+      "label": "charts-qa.js импортирует createTelemetryObserver; hooks before/after/dispose"
+    },
+    {
+      "from": "agent-telemetry",
+      "to": "slider-context",
+      "label": "cli.mjs создаёт loopback client; drainOutbox вызывает pendingTelemetry и ackTelemetry"
+    },
+    {
+      "from": "control-tests",
+      "to": "agent-telemetry",
+      "label": "telemetry/observer/cli и telemetry-outbox tests вызывают реальные публичные API"
+    },
+    {
+      "from": "control-tests",
+      "to": "slider-context",
+      "label": "scripts/tests/slider-context проверяет store/service/client/runtime/backup и outbox"
+    }
+  ]
+}

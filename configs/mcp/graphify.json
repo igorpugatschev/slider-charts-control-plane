@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "version": "0.9.102",
+  "launcher": "scripts/run-graphify-mcp.mjs",
+  "graph_directory": ".reports/graphify/workspace/slider-charts-control-plane/graphify-out",
+  "workspace_directory": ".reports/graphify/workspace",
+  "project_graph_directory": "graphify-out",
+  "repositories": [
+    "slider-charts-control-plane",
+    "charts-autotests",
+    "slider-charts-qa-docs",
+    "slider-charts-core",
+    "slider-charts-ms-office",
+    "slider-charts-office-js",
+    "slider-charts-server",
+    "slider-charts-installers"
+  ],
+  "exclude_patterns": [
+    "**/*.map",
+    "**/*.min.js",
+    "**/*.pdf",
+    "**/*.pptx",
+    "**/*.xlsx",
+    "**/*.zip",
+    "**/vendor/**",
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/build/**",
+    "**/.reports/**",
+    "**/artifacts/**",
+    "**/docs/codemap/**",
+    "**/.agents/skills/**",
+    "**/.env*",
+    "**/auth.json",
+    "**/*.pem",
+    "**/*.key",
+    "**/*.p12",
+    "**/*.pfx",
+    "**/.venv/**",
+    "**/.git/**"
+  ],
+  "repository_excludes": {
+    "slider-charts-ms-office": [
+      "**/ChartEditorWeb/static/js/**"
+    ]
+  },
+  "repository_generated_payloads": {
+    "slider-charts-ms-office": [
+      "**/ChartEditorWeb/static/js/**"
+    ]
+  }
+}

@@ -1,0 +1,958 @@
+{
+  "task_id": "28554",
+  "retrieved_date": "2026-10-06",
+  "status": "TEXT_COLLECTED_CONTENT_GAPS",
+  "web_control_plane_commit": "a6d0be54553d86ed0b0e67426cc404cfb3f5a8bb",
+  "sources": [
+    {
+      "id": "20758",
+      "title": "WEB.  Design",
+      "sha256": "0FEF4824387CA4FB645FAB4C45C8217404B8DAE0E1754C361069796289111D8B",
+      "retrieved_at": "2026-10-06T05:04:45.496Z",
+      "messages": 2,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "26926",
+      "title": "Диаграммы. Окрашивание сегмента линейной диаграммы",
+      "sha256": "15607203228A5E5B1B36005A7A6AFC7A4BF5AB9F8F8C5128E17DB705CC093889",
+      "retrieved_at": "2026-10-06T05:03:33.542Z",
+      "messages": 16,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "27102",
+      "title": "WEB. Таблицы",
+      "sha256": "C01B4EA432975F3720FE2D2CF5B03A7758B2974D35437B5AC0E246007FCB81CE",
+      "retrieved_at": "2026-10-06T05:04:27.254Z",
+      "messages": 51,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "27740",
+      "title": "[Диаграммы]. Некорректное поведение стрелок разницы на линейной диаграмме",
+      "sha256": "80B910F4C3C5B00E73FC75CAF357EE7FEDC4BC9672EFE1C8ACA3366741715697",
+      "retrieved_at": "2026-10-06T04:55:23.784Z",
+      "messages": 14,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28066",
+      "title": "Диаграммы. Реализация свободного (абсолютного) позиционирования меток данных",
+      "sha256": "4FDE543F7F51396C3CB87518FFF8627C88B784BDF76C896B6B43743748230023",
+      "retrieved_at": "2026-10-06T04:57:48.399Z",
+      "messages": 8,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28074",
+      "title": "Диаграммы. Возможность изменять часть линейного графика",
+      "sha256": "6A4F23A8E70ABE43EFD9BE6D90F2CA2A04A6E858A9B0C117A80D3F99591265B2",
+      "retrieved_at": "2026-10-06T04:58:00.695Z",
+      "messages": 12,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28122",
+      "title": "Диаграммы. Закрывается окно диаграмм",
+      "sha256": "9ECF34F83C604BC47245976BBD7C72DB2EE156F149D73A24D47D622F6CA8DB33",
+      "retrieved_at": "2026-10-06T04:55:51.379Z",
+      "messages": 12,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28132",
+      "title": "Диаграммы. Подтягивание цвета ячеек",
+      "sha256": "184CEF2A4A787B5FAFDA39B23F523CCA073F7A7868C8A5236942083E7F7C58DB",
+      "retrieved_at": "2026-10-06T04:58:06.167Z",
+      "messages": 19,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28142",
+      "title": "Диаграммы. Сохранение формата Excel при копировании и привязке данных",
+      "sha256": "9573AB2A22A72877EEB815DF0B347707DD10464E5A1D70E185FDC6DC291891B9",
+      "retrieved_at": "2026-10-06T04:56:38.937Z",
+      "messages": 26,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28180",
+      "title": "Диаграммы. Инструмент \"Копировать стиль диаграммы\"",
+      "sha256": "083E84E0F8065B4D5C83BE9873D5D5E7E6469E9E0FADB7C4ED2F5F2A89BE1294",
+      "retrieved_at": "2026-10-06T04:59:12.465Z",
+      "messages": 20,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28200",
+      "title": "Диаграммы. Работа с формулами",
+      "sha256": "2C099EB923C6A1720A5B837653F3F28DB4154FE0B0CD7F414AEDB9A2FC465784",
+      "retrieved_at": "2026-10-06T04:58:37.369Z",
+      "messages": 16,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28234",
+      "title": "Диаграммы. Проблема с пипеткой",
+      "sha256": "5FBA8006ABD655F6AB0100F5358C99A8C637E1E7C85B60C36005DD8FE4BCC49D",
+      "retrieved_at": "2026-10-06T04:56:07.34Z",
+      "messages": 9,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28302",
+      "title": "Диаграммы. Форматы дат",
+      "sha256": "E5B62AEDA6F982EFDDABDEDB25D11A0B8C08A0A9EF91EA09AF774A2D3B137A7C",
+      "retrieved_at": "2026-10-06T04:58:11.941Z",
+      "messages": 16,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28304",
+      "title": "Диаграммы. Вехи",
+      "sha256": "73A9FBFD29CF5A3F6390A9DCE6B25E7586EE646F8EAE19C037F341AF4AA1599B",
+      "retrieved_at": "2026-10-06T04:58:26.722Z",
+      "messages": 12,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28306",
+      "title": "Диаграммы. Стрелка общей разницы в линейной диаграмме",
+      "sha256": "26460F27E45DFEE92F604115DF2D48875702EF12FF427DDED35639DAA96EA251",
+      "retrieved_at": "2026-10-06T04:58:32.1Z",
+      "messages": 16,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28340",
+      "title": "КОНВЕРТОР. Обновление функционала под РЕДАКТОР",
+      "sha256": "984D84049F9158A2728BE0F64F268A7E32F0EB4BFD504B275EBB8E3BEC9FCA33",
+      "retrieved_at": "2026-10-06T05:06:11.583Z",
+      "messages": 54,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28354",
+      "title": "WEB. Поправить всплывающее меню",
+      "sha256": "AADBC366C601EFE15007A0DCDFEC9CEDE29346576DDFEE1681F3D75EC4118B47",
+      "retrieved_at": "2026-10-06T05:05:56.385Z",
+      "messages": 59,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28396",
+      "title": "WEB. Доработка. Таблица",
+      "sha256": "DA5FD5F10AFC0603A57D63F892BC65FF4F2EC97CB9F076F7CFB7E5F074C34B2E",
+      "retrieved_at": "2026-10-06T05:05:31.159Z",
+      "messages": 39,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28420",
+      "title": "Диаграммы. Иконка для копирования стиля диаграммы",
+      "sha256": "66FE5FCA9A2B9D0D028434BDE64EA2650FBC4227C93DFD85387AEE4765A8D44C",
+      "retrieved_at": "2026-10-06T05:04:12.768Z",
+      "messages": 13,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28428",
+      "title": "Диаграммы. Закругление",
+      "sha256": "2EEFF985C56E820030B63309D73A067035DDEACACAFBB58B1EE621D5F9FB4547",
+      "retrieved_at": "2026-10-06T04:58:42.702Z",
+      "messages": 26,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28434",
+      "title": "Диаграммы. Ошибка изменения цвета линии через легенду",
+      "sha256": "3B7269BF6A163157EFB2279F3E9DDA4CDD6BCB73B1A70CFA7A653EE27B84D4F2",
+      "retrieved_at": "2026-10-06T04:57:42.787Z",
+      "messages": 12,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28440",
+      "title": "Диаграммы. Голубые рамки остаются в файле после удаления (Х5)",
+      "sha256": "9BFEEC4568757811A4631AC51F4DEFE660B03D6715CB048731472ACF4AAC8216",
+      "retrieved_at": "2026-10-06T05:06:21.333Z",
+      "messages": 10,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28484",
+      "title": "Диаграммы. Проблема с диаграммой (Райфайзен)",
+      "sha256": "B6DEF3BC0E2345328C5BDEEF486298CC094FB9659858475D6A56CEBD9E0DB306",
+      "retrieved_at": "2026-10-06T04:57:14.022Z",
+      "messages": 14,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28486",
+      "title": "Диаграммы. Ганта. Массовое выделение даты задачи",
+      "sha256": "16B2F8FA5BFB3101D6C80B89EA2BEBCC88F79A2CA85F0D5AFDE721942729D0A6",
+      "retrieved_at": "2026-10-06T04:56:51.925Z",
+      "messages": 9,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28506",
+      "title": "Диаграммы. Таблица",
+      "sha256": "8AFD066DF6F9B15851AD681268A2E431BBF4A77411D0C0A3465859941EE5D7D4",
+      "retrieved_at": "2026-10-06T04:57:08.253Z",
+      "messages": 8,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28528",
+      "title": "Диаграммы",
+      "sha256": "25CA2D7E50A2738AC312D0EA0C1AB5BDB9462E25BAEA9D1A4023DC54DF05235E",
+      "retrieved_at": "2026-10-06T04:57:37.151Z",
+      "messages": 15,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28536",
+      "title": "Диаграммы. Частичное изменение текста метки",
+      "sha256": "6EE489788C386C6757E7E93EBE7BB33CB182154F3E87627384898C11B9B960E6",
+      "retrieved_at": "2026-10-06T04:59:18.864Z",
+      "messages": 8,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28552",
+      "title": "Диаграммы. Не работает обновление привязки (Эфес)",
+      "sha256": "855A6D593648C60FF232D585FAD53CEF6406B6F592A29821CCA3FEB5C632C3E3",
+      "retrieved_at": "2026-10-06T04:56:30.774Z",
+      "messages": 14,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28554",
+      "title": "Диаграммы. Релиз 12.0.0",
+      "sha256": "CCA26276F95439E4A2171DCE1006AE019F0798093AA6D9116DC77C5893FA6619",
+      "retrieved_at": "2026-10-06T05:10:30.582Z",
+      "messages": 43,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28556",
+      "title": "WEB. ДИАГРАММЫ. Сделать рефакторинг расчета размера таблицы при ресайзе.",
+      "sha256": "4BF0C7A4D9C2AB7AF4E614F483392E09FD90B29FBD2113619F8131A8AC539101",
+      "retrieved_at": "2026-10-06T04:59:59.177Z",
+      "messages": 30,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28580",
+      "title": "Диаграммы. Не применяется штриховка",
+      "sha256": "B44F135C1C0A908260217B1431A585865971B1353EAB2196FBBE0F9D9B81991B",
+      "retrieved_at": "2026-10-06T04:57:02.915Z",
+      "messages": 7,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28604",
+      "title": "Диаграммы. Проблема формул и привязки",
+      "sha256": "FE25C653E5DD2D673063D6322E472E7531FD01855F08201F9B8B61200C3239B7",
+      "retrieved_at": "2026-10-06T05:07:04.384Z",
+      "messages": 10,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28622",
+      "title": "ДИАГРАММЫ. Ошибка после перепривязки источника данных из excel",
+      "sha256": "A802877F485C7DEDD0F78BD9A014EEA98418D255D7286148140B610645E09C62",
+      "retrieved_at": "2026-10-06T04:59:54.791Z",
+      "messages": 36,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28662",
+      "title": "Диаграммы. Добавить выравнивание в таблице",
+      "sha256": "FD2F76A44B7024539E0E752402C5F26EC99F00B00902AB0DF116D678C6F81DAE",
+      "retrieved_at": "2026-10-06T05:05:06.411Z",
+      "messages": 8,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28684",
+      "title": "Диаграммы. Конвертация из ms office в р7 офис. Баг 1",
+      "sha256": "45381096FAC1F4F945A7D941812D4BA98C408E0F3AA2971616FA016E932B7B57",
+      "retrieved_at": "2026-10-06T04:57:19.429Z",
+      "messages": 6,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28686",
+      "title": "Диаграммы. Конвертация из ms office в р7 офис. Баг 2",
+      "sha256": "D62967887B2E9CE1F51CBDF4B0F005E626A1135576BFF7E66360B2CB0E0E3028",
+      "retrieved_at": "2026-10-06T05:03:24.051Z",
+      "messages": 7,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28770",
+      "title": "Диаграммы. Группировка диаграммы с элементом на слайде (Melon Fashion Group)",
+      "sha256": "C938C9A71FE864E75C9ECADD761EFCE9939520BC33B79D2131896DF27DB28A89",
+      "retrieved_at": "2026-10-06T04:58:53.878Z",
+      "messages": 23,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28802",
+      "title": "Диаграммы. Ошибка \"Что-то пошло не так\" (Райфайзен)",
+      "sha256": "69D09BC82FB91668A79252A6E4161D1C2754FF3D02DE63350C2D244636986CD9",
+      "retrieved_at": "2026-10-06T05:03:58.173Z",
+      "messages": 9,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28812",
+      "title": "Диаграммы. Добавить чтение внедренных шрифтов из pptx",
+      "sha256": "9F1D419FA3720C989AD060807955601B0BE1EF7047E3C641C94F08C83C936898",
+      "retrieved_at": "2026-10-06T04:58:58.951Z",
+      "messages": 5,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    },
+    {
+      "id": "28818",
+      "title": "Диаграммы. Окно предупреждение",
+      "sha256": "7C62E832D2607A09D5C4485677B1FC0E35E5AF3C068B984BEBEDF1FDC0DCEB41",
+      "retrieved_at": "2026-10-06T05:05:16.17Z",
+      "messages": 4,
+      "status": "TEXT_EXTRACTED",
+      "attachments_status": "ATTACHMENT_CONTENT_PENDING"
+    }
+  ],
+  "relations": [
+    {
+      "from": "20758",
+      "to": "26628",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/26628/"
+    },
+    {
+      "from": "20758",
+      "to": "26710",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/26710/"
+    },
+    {
+      "from": "20758",
+      "to": "28420",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28420/"
+    },
+    {
+      "from": "20758",
+      "to": "28676",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28676/"
+    },
+    {
+      "from": "20758",
+      "to": "28742",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28742/"
+    },
+    {
+      "from": "20758",
+      "to": "28756",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28756/"
+    },
+    {
+      "from": "20758",
+      "to": "28788",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28788/"
+    },
+    {
+      "from": "20758",
+      "to": "28790",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28790/"
+    },
+    {
+      "from": "20758",
+      "to": "28818",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28818/"
+    },
+    {
+      "from": "20758",
+      "to": "28840",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28840/"
+    },
+    {
+      "from": "20758",
+      "to": "28862",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28862/"
+    },
+    {
+      "from": "26926",
+      "to": "28074",
+      "source": "26926.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28074/"
+    },
+    {
+      "from": "27102",
+      "to": "28340",
+      "source": "27102.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28340/"
+    },
+    {
+      "from": "27102",
+      "to": "28354",
+      "source": "27102.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28354/"
+    },
+    {
+      "from": "27102",
+      "to": "28396",
+      "source": "27102.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28396/"
+    },
+    {
+      "from": "27102",
+      "to": "28556",
+      "source": "27102.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28556/"
+    },
+    {
+      "from": "28340",
+      "to": "24182",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/24182/"
+    },
+    {
+      "from": "28340",
+      "to": "25258",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/25258/"
+    },
+    {
+      "from": "28340",
+      "to": "27020",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27020/"
+    },
+    {
+      "from": "28340",
+      "to": "27102",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27102/"
+    },
+    {
+      "from": "28340",
+      "to": "27632",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27632/"
+    },
+    {
+      "from": "28340",
+      "to": "27634",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27634/"
+    },
+    {
+      "from": "28340",
+      "to": "27832",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27832/"
+    },
+    {
+      "from": "28340",
+      "to": "27898",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27898/"
+    },
+    {
+      "from": "28340",
+      "to": "28292",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28292/"
+    },
+    {
+      "from": "28340",
+      "to": "28314",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28314/"
+    },
+    {
+      "from": "28340",
+      "to": "28516",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28516/"
+    },
+    {
+      "from": "28354",
+      "to": "27102",
+      "source": "28354.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27102/"
+    },
+    {
+      "from": "28354",
+      "to": "27632",
+      "source": "28354.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27632/"
+    },
+    {
+      "from": "28354",
+      "to": "28396",
+      "source": "28354.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28396/"
+    },
+    {
+      "from": "28396",
+      "to": "27102",
+      "source": "28396.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27102/"
+    },
+    {
+      "from": "28396",
+      "to": "28354",
+      "source": "28396.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28354/"
+    },
+    {
+      "from": "28420",
+      "to": "20758",
+      "source": "28420.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/20758/"
+    },
+    {
+      "from": "28420",
+      "to": "28180",
+      "source": "28420.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28180/"
+    },
+    {
+      "from": "28434",
+      "to": "28142",
+      "source": "28434.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28142/"
+    },
+    {
+      "from": "28484",
+      "to": "28552",
+      "source": "28484.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28552/"
+    },
+    {
+      "from": "28484",
+      "to": "28622",
+      "source": "28484.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28622/"
+    },
+    {
+      "from": "28536",
+      "to": "28556",
+      "source": "28536.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28556/"
+    },
+    {
+      "from": "28554",
+      "to": "26926",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/26926/"
+    },
+    {
+      "from": "28554",
+      "to": "27740",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/27740/"
+    },
+    {
+      "from": "28554",
+      "to": "28066",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28066/"
+    },
+    {
+      "from": "28554",
+      "to": "28074",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28074/"
+    },
+    {
+      "from": "28554",
+      "to": "28122",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28122/"
+    },
+    {
+      "from": "28554",
+      "to": "28132",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28132/"
+    },
+    {
+      "from": "28554",
+      "to": "28142",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28142/"
+    },
+    {
+      "from": "28554",
+      "to": "28180",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28180/"
+    },
+    {
+      "from": "28554",
+      "to": "28200",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28200/"
+    },
+    {
+      "from": "28554",
+      "to": "28234",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28234/"
+    },
+    {
+      "from": "28554",
+      "to": "28302",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28302/"
+    },
+    {
+      "from": "28554",
+      "to": "28304",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28304/"
+    },
+    {
+      "from": "28554",
+      "to": "28306",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28306/"
+    },
+    {
+      "from": "28554",
+      "to": "28428",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28428/"
+    },
+    {
+      "from": "28554",
+      "to": "28434",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28434/"
+    },
+    {
+      "from": "28554",
+      "to": "28440",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28440/"
+    },
+    {
+      "from": "28554",
+      "to": "28484",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28484/"
+    },
+    {
+      "from": "28554",
+      "to": "28486",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28486/"
+    },
+    {
+      "from": "28554",
+      "to": "28506",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28506/"
+    },
+    {
+      "from": "28554",
+      "to": "28528",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28528/"
+    },
+    {
+      "from": "28554",
+      "to": "28536",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28536/"
+    },
+    {
+      "from": "28554",
+      "to": "28552",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28552/"
+    },
+    {
+      "from": "28554",
+      "to": "28580",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28580/"
+    },
+    {
+      "from": "28554",
+      "to": "28604",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28604/"
+    },
+    {
+      "from": "28554",
+      "to": "28662",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28662/"
+    },
+    {
+      "from": "28554",
+      "to": "28684",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28684/"
+    },
+    {
+      "from": "28554",
+      "to": "28686",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28686/"
+    },
+    {
+      "from": "28554",
+      "to": "28770",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28770/"
+    },
+    {
+      "from": "28554",
+      "to": "28802",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28802/"
+    },
+    {
+      "from": "28554",
+      "to": "28812",
+      "source": "28554.json",
+      "url": "https://tracker.example.internal/workgroups/group/122/tasks/task/view/28812/"
+    },
+    {
+      "from": "28556",
+      "to": "28536",
+      "source": "28556.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28536/)"
+    },
+    {
+      "from": "28684",
+      "to": "28686",
+      "source": "28684.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28686/"
+    },
+    {
+      "from": "28770",
+      "to": "28554",
+      "source": "28770.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28554/"
+    },
+    {
+      "from": "28802",
+      "to": "28484",
+      "source": "28802.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28484/"
+    },
+    {
+      "from": "28802",
+      "to": "28554",
+      "source": "28802.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28554/"
+    },
+    {
+      "from": "28812",
+      "to": "28554",
+      "source": "28812.json",
+      "url": "https://tracker.example.internal/workgroups/group/16/tasks/task/view/28554/"
+    },
+    {
+      "from": "28818",
+      "to": "20758",
+      "source": "28818.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/20758/"
+    },
+    {
+      "from": "28818",
+      "to": "27286",
+      "source": "28818.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27286/"
+    }
+  ],
+  "reference_boundaries": [
+    {
+      "from": "20758",
+      "to": "26628",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/26628/"
+    },
+    {
+      "from": "20758",
+      "to": "26710",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/26710/"
+    },
+    {
+      "from": "20758",
+      "to": "28676",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28676/"
+    },
+    {
+      "from": "20758",
+      "to": "28742",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28742/"
+    },
+    {
+      "from": "20758",
+      "to": "28756",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28756/"
+    },
+    {
+      "from": "20758",
+      "to": "28788",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28788/"
+    },
+    {
+      "from": "20758",
+      "to": "28790",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28790/"
+    },
+    {
+      "from": "20758",
+      "to": "28840",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28840/"
+    },
+    {
+      "from": "20758",
+      "to": "28862",
+      "source": "20758.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28862/"
+    },
+    {
+      "from": "28340",
+      "to": "24182",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/24182/"
+    },
+    {
+      "from": "28340",
+      "to": "25258",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/25258/"
+    },
+    {
+      "from": "28340",
+      "to": "27020",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27020/"
+    },
+    {
+      "from": "28340",
+      "to": "27632",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27632/"
+    },
+    {
+      "from": "28340",
+      "to": "27634",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27634/"
+    },
+    {
+      "from": "28340",
+      "to": "27832",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27832/"
+    },
+    {
+      "from": "28340",
+      "to": "27898",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27898/"
+    },
+    {
+      "from": "28340",
+      "to": "28292",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28292/"
+    },
+    {
+      "from": "28340",
+      "to": "28314",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28314/"
+    },
+    {
+      "from": "28340",
+      "to": "28516",
+      "source": "28340.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/28516/"
+    },
+    {
+      "from": "28354",
+      "to": "27632",
+      "source": "28354.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27632/"
+    },
+    {
+      "from": "28818",
+      "to": "27286",
+      "source": "28818.json",
+      "url": "https://tracker.example.internal/company/personal/user/7768/tasks/task/view/27286/"
+    }
+  ],
+  "gaps": [
+    "ATTACHMENT_CONTENT_PENDING",
+    "CHAT_COMPLETENESS_UNVERIFIED"
+  ]
+}

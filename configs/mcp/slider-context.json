@@ -1,0 +1,11 @@
+{
+  "name": "slider-context",
+  "transport": "stdio",
+  "command": "node",
+  "args": ["scripts/bitrix/mcp.mjs"],
+  "cwd": ".",
+  "runtime": "tools/bitrix-runtime",
+  "readOnly": true,
+  "scope": {"portal": "tracker.example.internal", "groupId": 16},
+  "tools": ["slider_context_fetch_task", "slider_bitrix_get_task", "slider_context_get_manifest", "slider_context_get_task_from_manifest", "slider_context_validate_completeness"]
+}

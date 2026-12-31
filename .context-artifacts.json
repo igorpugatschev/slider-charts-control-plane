@@ -1,0 +1,62 @@
+{
+  "allowed_external_roots": [
+    "../charts-autotests"
+  ],
+  "artifacts": [
+    {
+      "name": "desktop-context-registry",
+      "path": "./.context-artifacts.json",
+      "description": "Перечень контекстных материалов управляющего проекта, включая локальные dot-каталоги."
+    },
+    {
+      "name": "desktop-dot-agent-guidance",
+      "path": "./.agents/skills",
+      "description": "Навигация по локальному dot-каталогу навыков управляющего проекта; включается как контекст, поскольку AST-граф не охватывает Markdown."
+    },
+    {
+      "name": "desktop-document-relations",
+      "path": "./docs/codemap/codemap.json",
+      "description": "Курируемая карта модулей управляющего проекта; источники подтверждения связей указаны в docs/codemap/verification.md."
+    },
+    {
+      "name": "desktop-workspace-guidance",
+      "path": "./AGENTS.md",
+      "description": "Правила desktop-проекта SliderDiagram: зоны записи, source-only репозитории, research gate, Git workflow."
+    },
+    {
+      "name": "desktop-agent-layer",
+      "path": "./agents/slider-diagram-autotests",
+      "description": "Активные prompts и workflow-инструкции QA/SDET проекта SliderDiagram."
+    },
+    {
+      "name": "desktop-control-plane-docs",
+      "path": "./docs/slider-diagram-autotests",
+      "description": "Workspace map, QA process, Windows setup, tool runbooks и зафиксированные решения desktop-проекта."
+    },
+    {
+      "name": "desktop-project-status",
+      "path": "../charts-autotests/PROJECT_STATUS.md",
+      "description": "Проверенный текущий статус MVP, завершённые блоки, известные проблемы, evidence и следующие шаги. Читать первым при продолжении разработки."
+    },
+    {
+      "name": "desktop-qa-knowledge",
+      "path": "../charts-autotests/docs/qa",
+      "description": "Source-derived каталог правил, risk/traceability, test strategy, независимые oracles и результаты исследования SliderDiagram."
+    },
+    {
+      "name": "desktop-bug-knowledge",
+      "path": "../charts-autotests/docs/bugs",
+      "description": "Баг-репорты SliderDiagram и стабильные пользовательские сценарии ручного воспроизведения."
+    },
+    {
+      "name": "qa-methodology",
+      "path": "./qa-agent-methodology/knowledge/qa-methodology",
+      "description": "Универсальная QA test-design методология, oracle/evidence модели и think-cell extension для проектирования проверок."
+    },
+    {
+      "name": "qa-test-design-skill",
+      "path": "./qa-agent-methodology/skills/qa-test-design",
+      "description": "Исполняемые инструкции навыка qa-test-design и references для построения risk/state/domain моделей."
+    }
+  ]
+}

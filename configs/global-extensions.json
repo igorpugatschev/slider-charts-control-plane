@@ -1,0 +1,79 @@
+{
+  "contract": "global-extensions-registry-v1",
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "@example-org/example-org-opencode-plugin",
+      "kind": "plugin",
+      "inherited": true,
+      "path": "$HOME/.cache/opencode/node_modules/@example-org/example-org-opencode-plugin",
+      "sha256": null,
+      "note": "Объявлен в ~/.config/opencode/opencode.jsonc (plugins), загружается в каждой сессии OpenCode; probes не может вычислить хеш (фактическая раскладка .cache/opencode/npm), поэтому без закрепления."
+    },
+    {
+      "id": "codex.qa-test-design",
+      "kind": "skill",
+      "inherited": true,
+      "path": "$HOME/.codex/skills/qa-test-design",
+      "sha256": "5446cfdc3e561fee7c295491cbd1c457601ccff9da223b9007c7ed0c60027d05",
+      "note": "Ставится проектным installer qa-agent-methodology/scripts/install.mjs; ожидаемый хеш — digest SKILL.md источника qa-agent-methodology/skills/qa-test-design."
+    },
+    {
+      "id": "codex.subagent-orchestrator",
+      "kind": "skill",
+      "inherited": true,
+      "path": "$HOME/.codex/skills/subagent-orchestrator",
+      "sha256": "8f8ccb8f667f3373bfc6ea8c89a27b933d99c66f41fa9178ce36cbed32d52704",
+      "note": "Ставится проектным installer scripts/install-subagent-orchestrator.mjs; ожидаемый хеш — digest SKILL.md источника agents/subagent-orchestrator."
+    },
+    {
+      "id": "codex.system.imagegen",
+      "kind": "skill",
+      "inherited": true,
+      "path": "$HOME/.codex/skills/.system/imagegen",
+      "sha256": "706d4d96e1d5c9e6023fe3ccabba1bb34b364024d344fd25b8515ec7d28fe3c4",
+      "note": "Системный скилл Codex CLI (~/.codex/skills/.system), управляется клиентом; хеш по фактической установке, изменение фиксировать в PROJECT_STATUS.md."
+    },
+    {
+      "id": "codex.system.openai-docs",
+      "kind": "skill",
+      "inherited": true,
+      "path": "$HOME/.codex/skills/.system/openai-docs",
+      "sha256": "8ce8021101bcea594ff92ee6cfd8ca7641a49ee66d7bc6070555f1a33fc239d9",
+      "note": "Системный скилл Codex CLI (~/.codex/skills/.system), управляется клиентом; хеш по фактической установке, изменение фиксировать в PROJECT_STATUS.md."
+    },
+    {
+      "id": "codex.system.review-agent",
+      "kind": "skill",
+      "inherited": true,
+      "path": "$HOME/.codex/skills/.system/review-agent",
+      "sha256": "bb46315f6bc4b7051c05f807d19b1689b20418ac6c42590406d805c10fa2fd1a",
+      "note": "Системный скилл Codex CLI (~/.codex/skills/.system), управляется клиентом; хеш по фактической установке, изменение фиксировать в PROJECT_STATUS.md."
+    },
+    {
+      "id": "codex.system.skill-creator",
+      "kind": "skill",
+      "inherited": true,
+      "path": "$HOME/.codex/skills/.system/skill-creator",
+      "sha256": "cccd291077ec57c6f50ca6529f0f3fb93212da09473effb2fcec808e81b21288",
+      "note": "Системный скилл Codex CLI (~/.codex/skills/.system), управляется клиентом; хеш по фактической установке, изменение фиксировать в PROJECT_STATUS.md."
+    },
+    {
+      "id": "codex.system.skill-installer",
+      "kind": "skill",
+      "inherited": true,
+      "path": "$HOME/.codex/skills/.system/skill-installer",
+      "sha256": "2892d8b2fb11631132118f340aed80ae17e59d5a571fc2c4f4a4a7e73f139d52",
+      "note": "Системный скилл Codex CLI (~/.codex/skills/.system), управляется клиентом; хеш по фактической установке, изменение фиксировать в PROJECT_STATUS.md."
+    },
+    {
+      "id": "project.charts-qa.js",
+      "kind": "plugin",
+      "inherited": false,
+      "path": "$REPO/.opencode/plugins/charts-qa.js",
+      "sha256": "8f700892fa2839a291fd5fd74f2ce9ff91ffae5840eed506f20e961b553ba505",
+      "sha256Crlf": "19029a726dc837a10d312ceda57bfed47bb384e170b8c1eb767ca213ebe18697",
+      "note": "Проектный plugin: pre-task и path gate. sha256 закрепляет Git-содержимое с LF, sha256Crlf — тот же файл с CRLF. Оба побайтовых варианта проверяются; изменение кода даёт DRIFT."
+    }
+  ]
+}

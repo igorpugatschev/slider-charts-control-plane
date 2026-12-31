@@ -1,0 +1,3 @@
+graphifyy[mcp,sql]==0.9.102
+mcp==2.3.0
+tree-sitter-sql==0.3.11

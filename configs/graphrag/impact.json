@@ -1,0 +1,18 @@
+[
+  {
+    "task":"29168",
+    "repo":"slider-charts-core",
+    "base":"e3335fabe1775ca95aad6508be3319457b98baae",
+    "head":"45349d9f8f381b2710737ce4912fb56596266f43",
+    "build":"98846",
+    "buildSha":null,
+    "feature":"conditional-formatting",
+    "path":"src/controllers/spreadsheet/chartSpreadsheetController.ts",
+    "symbol":"onLuckysheetConditionalFormatsUpdated",
+    "added":").luckysheetrefreshgrid?.();",
+    "test":"src/controllers/spreadsheet/chartSpreadsheetController.test.ts",
+    "assertion":"redraws the sheet with its original fill after deleting a conditional formatting rule",
+    "caseId":"CF-29168-01",
+    "risk":"Обработчик применяет импортированные правила до перерисовки. Проверить восстановление заливки после удаления одного из нескольких правил."
+  }
+]

@@ -1,0 +1,257 @@
+{
+ "edges": [
+  {
+   "source": "caller",
+   "target": "missing_id",
+   "relation": "calls",
+   "source_file": "b.js",
+   "source_location": "L2"
+  },
+  {
+   "source": "file_a",
+   "target": "file_a__lexical_outer_0",
+   "relation": "contains",
+   "confidence": "EXTRACTED",
+   "source_file": "a.js",
+   "source_location": "L1"
+  },
+  {
+   "source": "file_a",
+   "target": "file_a__lexical_inner_41",
+   "relation": "contains",
+   "confidence": "EXTRACTED",
+   "source_file": "a.js",
+   "source_location": "L3"
+  },
+  {
+   "source": "file_a",
+   "target": "file_a__lexical_arrow_132",
+   "relation": "contains",
+   "confidence": "EXTRACTED",
+   "source_file": "a.js",
+   "source_location": "L8"
+  },
+  {
+   "source": "file_a",
+   "target": "file_a__lexical_helper_157",
+   "relation": "contains",
+   "confidence": "EXTRACTED",
+   "source_file": "a.js",
+   "source_location": "L9"
+  },
+  {
+   "source": "file_a",
+   "target": "file_a__lexical_shadow_179",
+   "relation": "contains",
+   "confidence": "EXTRACTED",
+   "source_file": "a.js",
+   "source_location": "L10"
+  },
+  {
+   "source": "file_a",
+   "target": "file_a__lexical_reassign_220",
+   "relation": "contains",
+   "confidence": "EXTRACTED",
+   "source_file": "a.js",
+   "source_location": "L11"
+  },
+  {
+   "source": "file_a",
+   "target": "file_a__lexical_sameLine_271",
+   "relation": "contains",
+   "confidence": "EXTRACTED",
+   "source_file": "a.js",
+   "source_location": "L12"
+  },
+  {
+   "source": "file_a__lexical_inner_41",
+   "target": "handler_a",
+   "relation": "calls",
+   "context": "call",
+   "confidence": "EXTRACTED",
+   "source_file": "a.js",
+   "source_location": "L3",
+   "adapter": "lexical-ownership-v1"
+  },
+  {
+   "source": "file_a__lexical_outer_0",
+   "target": "handler_a",
+   "relation": "calls",
+   "context": "call",
+   "confidence": "EXTRACTED",
+   "source_file": "a.js",
+   "source_location": "L4",
+   "adapter": "lexical-ownership-v1"
+  },
+  {
+   "source": "file_a__lexical_outer_0",
+   "target": "file_a__lexical_inner_41",
+   "relation": "calls",
+   "context": "call",
+   "confidence": "EXTRACTED",
+   "source_file": "a.js",
+   "source_location": "L5",
+   "adapter": "lexical-ownership-v1"
+  },
+  {
+   "source": "file_a__lexical_arrow_132",
+   "target": "file_a__lexical_helper_157",
+   "relation": "calls",
+   "context": "call",
+   "confidence": "EXTRACTED",
+   "source_file": "a.js",
+   "source_location": "L8",
+   "adapter": "lexical-ownership-v1"
+  },
+  {
+   "source": "file_a__lexical_sameLine_271",
+   "target": "handler_a",
+   "relation": "calls",
+   "context": "call",
+   "confidence": "EXTRACTED",
+   "source_file": "a.js",
+   "source_location": "L12",
+   "adapter": "lexical-ownership-v1"
+  },
+  {
+   "source": "file_b",
+   "target": "file_b__lexical_caller_23",
+   "relation": "contains",
+   "confidence": "EXTRACTED",
+   "source_file": "b.js",
+   "source_location": "L2"
+  },
+  {
+   "source": "file_b__lexical_caller_23",
+   "target": "handler_b",
+   "relation": "calls",
+   "context": "call",
+   "confidence": "EXTRACTED",
+   "source_file": "b.js",
+   "source_location": "L2",
+   "adapter": "lexical-ownership-v1"
+  }
+ ],
+ "added_nodes": [
+  {
+   "id": "file_a__lexical_outer_0",
+   "label": "outer()",
+   "file_type": "code",
+   "source_file": "a.js",
+   "source_location": "L1",
+   "_callable": true,
+   "metadata": {
+    "binding_scope": [
+     0,
+     318
+    ]
+   },
+   "adapter": "lexical-ownership-v1"
+  },
+  {
+   "id": "file_a__lexical_inner_41",
+   "label": "inner()",
+   "file_type": "code",
+   "source_file": "a.js",
+   "source_location": "L3",
+   "_callable": true,
+   "metadata": {
+    "binding_scope": [
+     17,
+     101
+    ]
+   },
+   "adapter": "lexical-ownership-v1"
+  },
+  {
+   "id": "file_a__lexical_arrow_132",
+   "label": "arrow()",
+   "file_type": "code",
+   "source_file": "a.js",
+   "source_location": "L8",
+   "_callable": true,
+   "metadata": {
+    "binding_scope": [
+     0,
+     318
+    ]
+   },
+   "adapter": "lexical-ownership-v1"
+  },
+  {
+   "id": "file_a__lexical_helper_157",
+   "label": "helper()",
+   "file_type": "code",
+   "source_file": "a.js",
+   "source_location": "L9",
+   "_callable": true,
+   "metadata": {
+    "binding_scope": [
+     0,
+     318
+    ]
+   },
+   "adapter": "lexical-ownership-v1"
+  },
+  {
+   "id": "file_a__lexical_shadow_179",
+   "label": "shadow()",
+   "file_type": "code",
+   "source_file": "a.js",
+   "source_location": "L10",
+   "_callable": true,
+   "metadata": {
+    "binding_scope": [
+     0,
+     318
+    ]
+   },
+   "adapter": "lexical-ownership-v1"
+  },
+  {
+   "id": "file_a__lexical_reassign_220",
+   "label": "reassign()",
+   "file_type": "code",
+   "source_file": "a.js",
+   "source_location": "L11",
+   "_callable": true,
+   "metadata": {
+    "binding_scope": [
+     0,
+     318
+    ]
+   },
+   "adapter": "lexical-ownership-v1"
+  },
+  {
+   "id": "file_a__lexical_sameLine_271",
+   "label": "sameLine()",
+   "file_type": "code",
+   "source_file": "a.js",
+   "source_location": "L12",
+   "_callable": true,
+   "metadata": {
+    "binding_scope": [
+     0,
+     318
+    ]
+   },
+   "adapter": "lexical-ownership-v1"
+  },
+  {
+   "id": "file_b__lexical_caller_23",
+   "label": "caller()",
+   "file_type": "code",
+   "source_file": "b.js",
+   "source_location": "L2",
+   "_callable": true,
+   "metadata": {
+    "binding_scope": [
+     0,
+     57
+    ]
+   },
+   "adapter": "lexical-ownership-v1"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Координация субагентов"
+  short_description: "Декомпозиция и ревью встроенными субагентами Codex"
+  default_prompt: "Используй $subagent-orchestrator для декомпозиции и проверки задачи встроенными субагентами Codex."
+
+policy:
+  allow_implicit_invocation: false

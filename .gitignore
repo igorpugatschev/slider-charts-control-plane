@@ -1,0 +1,35 @@
+/.env
+docs/.env
+
+# Локальные кэши и временные файлы
+.DS_Store
+.idea/
+.venv/
+.reports/
+.codex-hook-local/
+.codex/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.worktrees/
+
+# Генерируемые preview/render артефакты
+docs/diagrams/out/
+
+# Локальные пути и runtime Graphify
+configs/mcp/graphify.local.json
+configs/codex-hooks.local.json
+
+# Локальный runtime Playwright MCP и токен корпоративного gitlab-mcp
+tools/playwright-mcp-runtime/node_modules/
+tools/playwright-mcp-runtime/.browsers/
+.opencode/gitlab-token
+configs/portable-paths.local.json
+
+# Снапшоты страниц, которые playwright-mcp пишет в корень проекта
+.playwright-mcp/
+
+# Локальная Bitrix-сессия и независимый проектный runtime
+.local/bitrix/
+tools/bitrix-runtime/node_modules/
+work-journal.md

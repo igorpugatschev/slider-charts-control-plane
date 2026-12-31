@@ -1,0 +1,419 @@
+{
+  "contract": "environment-snapshot-v1",
+  "schemaVersion": 1,
+  "capturedAt": "2026-11-09T05:26:17.425Z",
+  "hostId": "f936c64eb2f99967",
+  "observations": {
+    "runtime.node": {
+      "status": "OBSERVED",
+      "reason": null,
+      "origin": {
+        "kind": "PROCESS",
+        "source": "process"
+      },
+      "policy": "EXACT",
+      "value": "v22.22.0"
+    },
+    "runtime.platform": {
+      "status": "OBSERVED",
+      "reason": null,
+      "origin": {
+        "kind": "PROCESS",
+        "source": "process"
+      },
+      "policy": "PLATFORM",
+      "value": "win32"
+    },
+    "runtime.arch": {
+      "status": "OBSERVED",
+      "reason": null,
+      "origin": {
+        "kind": "PROCESS",
+        "source": "process"
+      },
+      "policy": "PLATFORM",
+      "value": "x64"
+    },
+    "runtime.osRelease": {
+      "status": "OBSERVED",
+      "reason": null,
+      "origin": {
+        "kind": "PROCESS",
+        "source": "process"
+      },
+      "policy": "PLATFORM",
+      "value": "10.0.26220"
+    },
+    "runtime.npm": {
+      "status": "OBSERVED",
+      "reason": null,
+      "origin": {
+        "kind": "PROCESS",
+        "source": "process/npm"
+      },
+      "policy": "EXACT",
+      "value": "10.9.4"
+    },
+    "runtime.git": {
+      "status": "OBSERVED",
+      "reason": null,
+      "origin": {
+        "kind": "PROCESS",
+        "source": "process/git"
+      },
+      "policy": "EXACT",
+      "value": "2.52.0.windows.1"
+    },
+    "repos.controlPlane": {
+      "status": "OBSERVED",
+      "reason": null,
+      "origin": {
+        "kind": "FILE",
+        "source": "$REPO"
+      },
+      "policy": "EXACT",
+      "value": {
+        "sha": "03fab8b2d96092e34d34f68933d57351e024bd33",
+        "dirty": true
+      }
+    },
+    "repos.chartsAutotests": {
+      "status": "OBSERVED",
+      "reason": null,
+      "origin": {
+        "kind": "FILE",
+        "source": "$FRAMEWORK"
+      },
+      "policy": "EXACT",
+      "value": {
+        "sha": "5f5619e64a1b5e4e95a2ab9241584f5f8b87bcd1",
+        "dirty": false
+      }
+    },
+    "dependencies.framework": {
+      "status": "DEGRADED",
+      "reason": "COVERAGE_INCOMPLETE",
+      "origin": {
+        "kind": "FILESYSTEM",
+        "source": "$FRAMEWORK/package-lock.json"
+      },
+      "policy": "EXACT",
+      "value": {
+        "lockSha256": "6e5bf92182905cedb806d467691738ef184c1ec1833419e68800f5b8b94d0042",
+        "manifestSha256": "7c52ebe7261b68e3795906a7209f42a5c7591e7701e0fd00e8741b12f5149060",
+        "installedSha256": "8a7c8845940463b87db85cb8aeccba14d6f7fc83140a314eed315be6ce2207a1",
+        "packages": 248,
+        "engines": {
+          "node": "22.22.0",
+          "npm": ">=11.14.1 <12"
+        },
+        "nvmrc": "22.22.0"
+      }
+    },
+    "dependencies.bitrix": {
+      "status": "DEGRADED",
+      "reason": "COVERAGE_INCOMPLETE",
+      "origin": {
+        "kind": "FILESYSTEM",
+        "source": "$REPO/tools/bitrix-runtime/package-lock.json"
+      },
+      "policy": "EXACT",
+      "value": {
+        "lockSha256": "4ee4745ee28c170d846b48159ca160c7fe7384fef6594333eb1edf6e03edf7b5",
+        "manifestSha256": "941782afef295695896ce29e7b081971a36043824968af213883b17b8b93ffde",
+        "installedSha256": "d7f22f6c89c53bde10779e4eac21d2ab028becbac6b51c5e4dbbaeb668d12c90",
+        "packages": 3,
+        "engines": {
+          "node": ">=22"
+        },
+        "nvmrc": null
+      }
+    },
+    "dependencies.playwright": {
+      "status": "OBSERVED",
+      "reason": null,
+      "origin": {
+        "kind": "FILESYSTEM",
+        "source": "$REPO/tools/playwright-mcp-runtime/package-lock.json"
+      },
+      "policy": "EXACT",
+      "value": {
+        "lockSha256": "cbb603469398e99e431ce7fba4c5e90f13c564c56b937dcb8800d3ab5ad73245",
+        "manifestSha256": "2f256e059f6bdffab4d407771789848c7ba23acbdd436f6523370cf4407ced8b",
+        "installedSha256": "cc4f00b2e44c8c87dacb1bcc524776c1df602825a509396f8930aee060503122",
+        "packages": 3,
+        "engines": {
+          "node": ">=20"
+        },
+        "nvmrc": null
+      }
+    },
+    "graphify.pin": {
+      "status": "DEGRADED",
+      "reason": "PIN_INVALID",
+      "origin": {
+        "kind": "FILE",
+        "source": "$REPO/requirements-tools.txt"
+      },
+      "policy": "EXACT",
+      "value": null
+    },
+    "graphify.installed": {
+      "status": "DEGRADED",
+      "reason": "VERSION_AMBIGUOUS",
+      "origin": {
+        "kind": "FILE",
+        "source": "$REPO/.venv"
+      },
+      "policy": "EXACT",
+      "value": null
+    },
+    "graphify.receipt": {
+      "status": "DEGRADED",
+      "reason": "RECEIPT_NOT_REVALIDATED",
+      "origin": {
+        "kind": "FILE",
+        "source": "$REPO/.reports/graphify/workspace/registry.json"
+      },
+      "policy": "EXACT",
+      "value": {
+        "schemaVersion": 2,
+        "freshness": "CURRENT",
+        "extraction": "PARTIAL",
+        "sourceSha": "03fab8b2d96092e34d34f68933d57351e024bd33"
+      }
+    },
+    "clients.versions": {
+      "status": "DEGRADED",
+      "reason": "COVERAGE_INCOMPLETE",
+      "origin": {
+        "kind": "FILESYSTEM",
+        "source": "$HOME/client-package-metadata"
+      },
+      "policy": "EXACT",
+      "value": [
+        {
+          "id": "codex",
+          "version": "0.141.0"
+        }
+      ]
+    },
+    "clients.mcpDeclarations": {
+      "status": "DEGRADED",
+      "reason": "COVERAGE_INCOMPLETE",
+      "origin": {
+        "kind": "DECLARATION",
+        "source": "$REPO/client-declarations"
+      },
+      "policy": "EXACT",
+      "value": [
+        {
+          "id": "codex.Gitlab",
+          "enabled": null,
+          "type": "unknown"
+        },
+        {
+          "id": "codex.node_repl",
+          "enabled": null,
+          "type": "unknown"
+        },
+        {
+          "id": "codex.socraticode",
+          "enabled": false,
+          "type": "unknown"
+        },
+        {
+          "id": "gitlab",
+          "enabled": true,
+          "type": "remote"
+        },
+        {
+          "id": "graphify",
+          "enabled": true,
+          "type": "local"
+        },
+        {
+          "id": "playwright",
+          "enabled": true,
+          "type": "local"
+        },
+        {
+          "id": "slider-context",
+          "enabled": false,
+          "type": "stdio"
+        },
+        {
+          "id": "socraticode",
+          "enabled": false,
+          "type": "local"
+        }
+      ]
+    },
+    "clients.mcpConnections": {
+      "status": "UNKNOWN",
+      "reason": "CONNECTION_NOT_PROBED",
+      "origin": {
+        "kind": "POLICY",
+        "source": "process"
+      },
+      "policy": "EXACT",
+      "value": null
+    },
+    "skills.project": {
+      "status": "DEGRADED",
+      "reason": "COVERAGE_INCOMPLETE",
+      "origin": {
+        "kind": "FILESYSTEM",
+        "source": "$REPO/.agents/skills"
+      },
+      "policy": "EXACT",
+      "value": [
+        {
+          "id": "project.gitlab-mcp",
+          "sha256": "d9214a818fcf4ce00b464f7639ed3ad23b85ed21b73da3d05ff9e57f92c5056b",
+          "inherited": false
+        },
+        {
+          "id": "project.graphify-first",
+          "sha256": "d3436a1ffdb2bb988a2a6aba5a6f5cca2a0cd69993eb590c12ccb1e7b99f44cd",
+          "inherited": false
+        },
+        {
+          "id": "project.ub-mode",
+          "sha256": "4120873db2e3681ea9b7de4d7105fc9d3406657c9ada91ce77b9b3c4962f3202",
+          "inherited": false
+        }
+      ]
+    },
+    "skills.global": {
+      "status": "DEGRADED",
+      "reason": "COVERAGE_INCOMPLETE",
+      "origin": {
+        "kind": "FILESYSTEM",
+        "source": "$HOME/skills"
+      },
+      "policy": "EXACT",
+      "value": [
+        {
+          "id": "codex.codebase-exploration",
+          "sha256": "7007b5cd4cb9d214143f1180be6a8cc3ef3fb88d0c48a87477736988055c0bd3",
+          "inherited": true
+        },
+        {
+          "id": "codex.codebase-management",
+          "sha256": "504630544bfc7dc7800ff9f9e90f224746694709423cf834c01c1bdb5327ddf0",
+          "inherited": true
+        },
+        {
+          "id": "codex.karpathy-guidelines",
+          "sha256": "6e22cc54cb02a5e98ae42d06d9d7292db0c1b43894831b32879beb0166b2aea7",
+          "inherited": true
+        },
+        {
+          "id": "codex.pdf",
+          "sha256": "d108cf2b36355ab37eb5962933f4d09785ec002f3105c506129320209306b9d2",
+          "inherited": true
+        },
+        {
+          "id": "codex.playwright",
+          "sha256": "0ffaabcc8e0990627c4725f18bf1c7955534a796c1c199e872909de2013ce6a8",
+          "inherited": true
+        },
+        {
+          "id": "codex.qa-test-design",
+          "sha256": "10dd14459e782675fab6c9273e38f9a9c19f44d860ac579ae9675990ef9eaf8d",
+          "inherited": true
+        },
+        {
+          "id": "codex.subagent-orchestrator",
+          "sha256": "97103fd118333dbfd896bab1205951ccd349df872eac122f4799c58898c09631",
+          "inherited": true
+        },
+        {
+          "id": "codex.system.imagegen",
+          "sha256": "706d4d96e1d5c9e6023fe3ccabba1bb34b364024d344fd25b8515ec7d28fe3c4",
+          "inherited": true
+        },
+        {
+          "id": "codex.system.openai-docs",
+          "sha256": "8ce8021101bcea594ff92ee6cfd8ca7641a49ee66d7bc6070555f1a33fc239d9",
+          "inherited": true
+        },
+        {
+          "id": "codex.system.review-agent",
+          "sha256": "bb46315f6bc4b7051c05f807d19b1689b20418ac6c42590406d805c10fa2fd1a",
+          "inherited": true
+        },
+        {
+          "id": "codex.system.skill-creator",
+          "sha256": "cccd291077ec57c6f50ca6529f0f3fb93212da09473effb2fcec808e81b21288",
+          "inherited": true
+        },
+        {
+          "id": "codex.system.skill-installer",
+          "sha256": "2892d8b2fb11631132118f340aed80ae17e59d5a571fc2c4f4a4a7e73f139d52",
+          "inherited": true
+        }
+      ]
+    },
+    "plugins.global": {
+      "status": "DEGRADED",
+      "reason": "COVERAGE_INCOMPLETE",
+      "origin": {
+        "kind": "FILESYSTEM",
+        "source": "$HOME/plugins"
+      },
+      "policy": "EXACT",
+      "value": [
+        {
+          "id": "@example-org/example-org-opencode-plugin",
+          "sha256": null,
+          "inherited": true
+        },
+        {
+          "id": "project.charts-qa.js",
+          "sha256": "938554335e78e419adde5e2436e3bdce2ccbd55c6afd091102f309b0fff9952a",
+          "inherited": false
+        }
+      ]
+    },
+    "hooks.phases": {
+      "status": "DECLARED",
+      "reason": null,
+      "origin": {
+        "kind": "DECLARATION",
+        "source": "$REPO/configs/codex-hooks.slider-diagram.json"
+      },
+      "policy": "EXACT",
+      "value": {
+        "sha256": "e5adbe6cd6ebe0e8e57feb7e724dcb3417ed2aa59af1a3915295b3c757f7e4b5",
+        "phases": [
+          "pre-task",
+          "pre-edit",
+          "pre-commit",
+          "post-task"
+        ]
+      }
+    },
+    "disks.state": {
+      "status": "OBSERVED",
+      "reason": null,
+      "origin": {
+        "kind": "FILESYSTEM",
+        "source": "$HOME/.local/state"
+      },
+      "policy": "EXACT",
+      "value": "LOCAL"
+    },
+    "disks.reports": {
+      "status": "OBSERVED",
+      "reason": null,
+      "origin": {
+        "kind": "FILESYSTEM",
+        "source": "$REPO/.reports"
+      },
+      "policy": "EXACT",
+      "value": "LOCAL"
+    }
+  }
+}

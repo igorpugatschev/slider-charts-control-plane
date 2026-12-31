@@ -1,0 +1,144 @@
+{
+  "tune": {
+    "core": [
+      ["условное форматирование","src/r7-specific/utils/conditionalFormattingParser.ts"],
+      ["search: conditional formatting","src/r7-specific/utils/conditionalFormattingParser.ts"],
+      ["парсер условного форматирования","src/r7-specific/utils/conditionalFormattingParser.ts"]
+    ],
+    "charts-autotests": [
+      ["29168","docs/qa/29168-r7.md","docs/qa/29168-cf.md","docs/bugs/29168-cf.md"],
+      ["search: 29168 cf","docs/bugs/29168-cf.md","docs/qa/29168-cf.md"],
+      ["search: 29168","docs/bugs/29168-cf.md"]
+    ],
+    "qa-docs": [
+      ["привязки данных","docs/features/data-links.md"],
+      ["конвертация диаграмм","docs/features/conversion.md"]
+    ]
+  },
+  "control": {
+    "charts-autotests": [
+      ["29182","docs/bugs/29182-excel-mac-local-cf.md","docs/bugs/29182-r7-conversion-98782.md","docs/bugs/29182-r7-size.md","docs/bugs/29182-scale-midpoint.md","docs/qa/29182-links-delta-2026-12-16.md","docs/qa/29182-mac-1212.md","docs/qa/29182-macos-final-2026-12-16.md","docs/qa/29182-macos-links-2026-12-15.md","docs/qa/29182-ms-macos-2026-12-16.md","docs/qa/29182-r7-1212-smoke.md","docs/qa/29182-r7-98782.md","docs/qa/29182-r7-macos-2026-12-15.md","docs/qa/29182-r7-reg17.md","docs/qa/29182-x64-2026-12-15.md","docs/qa/29182-x64-2026-12-16.md"],
+      ["R7-CF-01","docs/bugs/29168-cf.md"],
+      ["R7-CF-02","docs/bugs/29168-cf.md"],
+      ["CF-29168-01","docs/qa/29168-r7.md"],
+      ["search: 29182 midpoint","docs/bugs/29182-scale-midpoint.md"],
+      ["search: 29182 macos final","docs/qa/29182-macos-final-2026-12-16.md"],
+      ["search: 29182 links delta","docs/qa/29182-links-delta-2026-12-16.md"],
+      ["search: 29182 r7 size","docs/bugs/29182-r7-size.md"],
+      ["search: 29182 98782 conversion","docs/bugs/29182-r7-conversion-98782.md"],
+      ["search: 29182 r7 reg17","docs/qa/29182-r7-reg17.md"],
+      ["search: 29182 1212 smoke","docs/qa/29182-r7-1212-smoke.md"],
+      ["docs/qa/29168-r7.md","docs/qa/29168-r7.md"],
+      ["StrictShapeInput","framework-tests/component-integration/shared/unit/ooxml/pptx-inspector.spec.ts"],
+      ["RecordingCdp","framework-tests/unit/shared/unit/r7/slider-diagram-driver.spec.ts"],
+      ["FakeCdp","AMBIGUOUS"],
+      ["SpreadsheetDiscovery","AMBIGUOUS"],
+      ["12916898765","NO_MATCH"],
+      ["R7-CF-99991","NO_MATCH"],
+      ["docs/qa/29168-macos.md","NO_MATCH"],
+      ["search: 29182 zznotfound","NO_MATCH"]
+    ],
+    "qa-docs": [
+      ["условное форматирование","docs/features/conditional-formatting.md"],
+      ["search: office update","docs/features/office-update.md"],
+      ["установка Slider Diagram","docs/features/office-update.md"],
+      ["search: шаблон страницы","docs/templates/feature.md"],
+      ["search: functionality","docs/onboarding/functionality.md"],
+      ["docs/features/conversion.md","docs/features/conversion.md"],
+      ["docs\\features\\data-links.md","docs/features/data-links.md"],
+      ["docs/features/conditional-formatting.md","docs/features/conditional-formatting.md"],
+      ["docs/features/unknown.md","NO_MATCH"],
+      ["search: несуществующаяфункция","NO_MATCH"]
+    ],
+    "ms-office": [
+      ["ThisAddIn_Startup","AMBIGUOUS"],
+      ["Application","AMBIGUOUS"],
+      ["SendMessage","AMBIGUOUS"],
+      ["CustomChartController","AMBIGUOUS"],
+      ["ExcelAddIn1/ThisAddIn.cs::ThisAddIn_Startup","ExcelAddIn1/ThisAddIn.cs"],
+      ["PowerPointAddIn4\\ThisAddIn.cs::ThisAddIn_Startup","PowerPointAddIn4/ThisAddIn.cs"],
+      ["ExcelAdapter","ExcelAddIn1/Controller/ExcelAdapter.cs"],
+      ["IExcelRangeSerializer","ExcelAddIn1/Controller/ExcelAdapter.cs"],
+      ["ExcelRangeSerializer","ExcelAddIn1/Controller/ExcelAdapter.cs"],
+      ["WebCommunicationService","PowerPointAddIn4.ChartEditor/Service/WebCommunicationService.cs"],
+      ["PowerPointAddIn4.ChartEditor/Service/WebCommunicationService.cs::OnMessageReceived","PowerPointAddIn4.ChartEditor/Service/WebCommunicationService.cs"],
+      ["ExcelAddIn1/ThisAddIn.cs::WebCommunicationService","NO_MATCH"],
+      ["exceladdin1/ThisAddIn.cs::ThisAddIn_Startup","NO_MATCH"],
+      ["ThisAddIn_StartupMissing","NO_MATCH"]
+    ],
+    "core": [
+      ["BarChartDataService","src/charts/chartjs/bar/barChartDataService.ts"],
+      ["ChartEditorConfig","src/chartEditorConfig.ts"],
+      ["BarsService","src/chartjs/chartjs-plugin-customannotations/src/barsService.ts"],
+      ["AxisAnnotation","src/chartjs/chartjs-plugin-customannotations/src/types/axis.js"],
+      ["R7ConditionalFormattingParser","src/r7-specific/utils/conditionalFormattingParser.ts"],
+      ["src/controllers/spreadsheet/chartSpreadsheetController.ts::onLuckysheetConditionalFormatsUpdated","src/controllers/spreadsheet/chartSpreadsheetController.ts"],
+      ["src/ms-office-specific/officeMediator.ts::postCommand","src/ms-office-specific/officeMediator.ts"],
+      ["src/ms-office-specific/rpcClient.ts::request","src/ms-office-specific/rpcClient.ts"],
+      ["src/ms-office-specific/rpcServer.ts","src/ms-office-specific/rpcServer.ts"],
+      ["ExcelAdapter","src/types/excelAdapter.ts"],
+      ["sendUrlToServer","src/r7-specific/plugins/loader/plugin.ts"],
+      ["ChartSpreadsheetController","AMBIGUOUS"],
+      ["RPCCommand","AMBIGUOUS"],
+      ["BroadcastMessage","AMBIGUOUS"],
+      ["R7ConditionalFormattingParserX","NO_MATCH"],
+      ["src/missing.ts::RPCClient","NO_MATCH"],
+      ["search: условное отсутствующийсимвол","NO_MATCH"],
+      ["search: bar chart data service","src/charts/chartjs/bar/barChartDataService.ts"],
+      ["search: office mediator","src/ms-office-specific/officeMediator.ts"],
+      ["search: порт сервера ws","src/constants/server.ts"]
+    ],
+    "office-js": [
+      ["sendUrlToServer","src/commands/index.ts"],
+      ["RPCClient","src/common/communication/dialog/rpcClient.ts"],
+      ["RPCServer","src/common/communication/dialog/rpcServer.ts"],
+      ["SocketRPC","src/common/communication/sockets/socketRPC.ts"],
+      ["ExcelAdapter","AMBIGUOUS"],
+      ["LOCAL_SERVER_URL","src/common/constants.ts"],
+      ["src/common/communication/dialog/rpcServer.ts::respond","src/common/communication/dialog/rpcServer.ts"],
+      ["src/commands/index.ts::RPCServer","NO_MATCH"],
+      ["LOCAL_SERVER_PORT_WSS","NO_MATCH"],
+      ["search: send url server","src/commands/index.ts"]
+    ],
+    "server": [
+      ["DATA_FOLDER","src/server/env.ts"],
+      ["RPCCommand","src/common/types.ts"],
+      ["BroadcastMessage","src/common/types.ts"],
+      ["src/server/api/rpc.ts","src/server/api/rpc.ts"],
+      ["package.json::build-server","package.json"],
+      ["src/common/constants.ts::DATA_FOLDER","NO_MATCH"],
+      ["search: heartbeat threshold","src/common/constants.ts"],
+      ["search: порт ws","src/common/constants.ts"]
+    ],
+    "installers": [
+      ["wait_for_registration","macos/ms-office/registration.sh"],
+      ["registration_command","macos/ms-office/registration.sh"],
+      ["CommandFailure","scripts/js/process_utils.js"],
+      ["ServiceScenario","tests/InstallerCustomActionsTests.cpp"],
+      ["scripts/js/build_server.js::main","scripts/js/build_server.js"],
+      ["macos/ms-office/uninstall.sh","macos/ms-office/uninstall.sh"],
+      ["search: регистрация wait","macos/ms-office/registration.sh"],
+      ["wait_for_registration_linux","NO_MATCH"]
+    ],
+    "control-plane": [
+      ["sourceSnapshot","scripts/graphify-workspace.mjs"],
+      ["documentGraph","scripts/graphify-workspace.mjs"],
+      ["repositoryPaths","scripts/graphify/paths.mjs"],
+      ["resolveExecutable","scripts/graphify/paths.mjs"],
+      ["query_adapter","scripts/graphify_mcp.py"],
+      ["exact_candidates","scripts/graphify_mcp.py"],
+      ["scripts/graphify-workspace.mjs::repositoryPaths","NO_MATCH"],
+      ["scripts/qa-knowledge/lookup.mjs::lookup","scripts/qa-knowledge/lookup.mjs"]
+    ],
+    "server+office-js": [
+      ["LOCAL_SERVER_PORT","src/common/constants.ts","src/common/constants.ts"],
+      ["LOCAL_SERVER_PORT_WS","src/common/constants.ts","src/common/constants.ts"],
+      ["HEARTBEAT_TIME","src/common/constants.ts","src/common/constants.ts"],
+      ["HEARTBEAT_THRESHOLD","src/common/constants.ts","src/common/constants.ts"],
+      ["ServerRPCMessage","src/common/types.ts","src/common/communication/types.ts"],
+      ["EditorRPCMessage","src/common/types.ts","src/common/communication/types.ts"],
+      ["LinksManagerRPCMessage","src/common/types.ts","src/common/communication/types.ts"],
+      ["OfficeConnectionType","src/common/types.ts","src/common/communication/types.ts"]
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-08-14",
+  "reference_product": "think-cell",
+  "application_policy": "comparative-oracle-requires-target-confirmation",
+  "behaviors": [
+    {
+      "behavior_id": "TC-BAR-VARIANTS",
+      "domain": "chart-structure",
+      "statement_ru": "Столбчатая/линейчатая диаграмма поддерживает simple/stacked, 100% stacked и clustered варианты; bar рассматривается как повёрнутый column.",
+      "states": ["simple", "stacked", "percent-stacked", "clustered", "rotated"],
+      "events": ["change-chart-type", "rotate"],
+      "invariants": ["data values are preserved across a reversible type/orientation change"],
+      "test_ideas": ["type A -> type B -> original", "save/reopen each state", "undo/redo conversion"],
+      "source_refs": ["TC-MANUAL-COLUMN-LINE-AREA"],
+      "applies_to": ["column", "bar"]
+    },
+    {
+      "behavior_id": "TC-SEGMENT-ORDER-GAPS",
+      "domain": "chart-geometry",
+      "statement_ru": "Порядок сегментов имеет sheet, reverse, ascending и descending режимы; ширина столбца меняется согласованно по диаграмме, category gap регулируется отдельно.",
+      "states": ["sheet-order", "reverse-sheet-order", "ascending", "descending", "custom-gap"],
+      "events": ["change-segment-order", "resize-bar", "change-category-gap"],
+      "invariants": ["ordering mode is deterministic", "all regular bars keep equal width"],
+      "test_ideas": ["duplicates and equal values", "negative and zero values", "minimum/maximum reachable gaps"],
+      "source_refs": ["TC-MANUAL-COLUMN-LINE-AREA"],
+      "applies_to": ["stacked-column", "stacked-bar", "percent-stacked-column", "percent-stacked-bar"]
+    },
+    {
+      "behavior_id": "TC-LABEL-AUTO-LAYOUT",
+      "domain": "labels",
+      "statement_ru": "Автоматическое размещение подписей зависит от доступного места; при тесноте подпись смещается или выносится с линией, а ручное положение должно сохраняться при последующем layout.",
+      "states": ["auto-inside", "auto-offset", "auto-outside", "manual-position"],
+      "events": ["resize-chart", "change-label-length", "drag-label", "change-data"],
+      "invariants": ["label remains associated with its data item", "manual placement is retained when possible"],
+      "test_ideas": ["long labels", "small segments", "dense adjacent labels", "save/reopen manual placement"],
+      "source_refs": ["TC-MANUAL-LABELS"],
+      "applies_to": ["charts-with-labels"]
+    },
+    {
+      "behavior_id": "TC-LABEL-CONTENT-FORMAT",
+      "domain": "labels",
+      "statement_ru": "Числовая/датовая подпись имеет формат и content mode; замена динамического поля произвольным текстом переводит подпись в отдельное состояние и прекращает автоматическое обновление поля.",
+      "states": ["dynamic-value", "dynamic-percent", "dynamic-combined", "custom-text", "restored-dynamic"],
+      "events": ["change-number-format", "change-date-format", "change-content", "overwrite-text", "restore-field"],
+      "invariants": ["dynamic labels follow data", "custom text is not silently overwritten"],
+      "test_ideas": ["locale separators", "magnitude", "date/time formats", "update data after custom text"],
+      "source_refs": ["TC-MANUAL-LABELS"],
+      "applies_to": ["charts-with-labels"]
+    },
+    {
+      "behavior_id": "TC-AXIS-LIFECYCLE",
+      "domain": "axes",
+      "statement_ru": "Ось поддерживает automatic/manual scale, absolute/percent mode, linear/logarithmic scale, direction, breaks и возврат к автоматическому состоянию с ограничениями по данным.",
+      "states": ["automatic", "manual", "absolute", "percent", "linear", "logarithmic", "reversed", "broken"],
+      "events": ["set-scale", "fit-to-data", "toggle-percent", "toggle-log", "reverse", "add-break", "remove-break"],
+      "invariants": ["unsupported logarithmic values are not silently represented as valid", "reset returns to data-fitted scale"],
+      "test_ideas": ["zero/negative/log powers", "stacked totals", "break boundary", "save/reopen and undo/redo"],
+      "source_refs": ["TC-MANUAL-AXES"],
+      "applies_to": ["charts-with-value-axis"]
+    },
+    {
+      "behavior_id": "TC-ANNOTATION-DERIVED-VALUES",
+      "domain": "annotations",
+      "statement_ru": "Difference, CAGR и value-line annotations вычисляют значения из данных и должны обновляться после изменения источника; направление, endpoints, формат и положение образуют отдельные состояния.",
+      "states": ["absent", "attached", "moved", "reformatted", "data-updated", "deleted"],
+      "events": ["add", "move-endpoint", "cycle-direction", "change-data", "format", "delete", "undo", "redo"],
+      "invariants": ["derived value matches selected endpoints and data", "annotation stays attached to intended items"],
+      "test_ideas": ["absolute and relative difference", "date-based CAGR", "multiple annotations", "save/reopen"],
+      "source_refs": ["TC-MANUAL-ANNOTATIONS"],
+      "applies_to": ["supported-quantitative-charts"]
+    },
+    {
+      "behavior_id": "TC-DATA-LINK-STATE-MACHINE",
+      "domain": "data-links",
+      "statement_ru": "Excel link проходит состояния current, update-pending, updated, automatic, disconnected, restore-failed и broken; доступны update, revert, restore, source switch и break-link.",
+      "states": ["unlinked", "current", "pending", "updated", "automatic", "disconnected", "restore-failed", "broken"],
+      "events": ["link", "change-source-data", "update-once", "revert", "enable-auto", "disconnect", "restore", "switch-source", "break-link"],
+      "invariants": ["last used data remains available when source is unavailable", "breaking link does not delete source or chart data"],
+      "test_ideas": ["close/reopen apps", "rename/move workbook or sheet", "edit local datasheet while disconnected", "copy linked chart"],
+      "source_refs": ["TC-MANUAL-MANAGE-LINKS", "MS-POWERPOINT-EXCEL-LINK"],
+      "applies_to": ["excel-linked-elements"]
+    },
+    {
+      "behavior_id": "TC-LINKED-RANGE-TRANSFORM",
+      "domain": "data-links",
+      "statement_ru": "Связанный диапазон можно перемещать, изменять по строкам/столбцам, транспонировать и интерпретировать через data layout без изменения исходных Excel-данных.",
+      "states": ["linked-default-layout", "resized-range", "transposed", "custom-layout"],
+      "events": ["move-frame", "resize-frame", "transpose-link", "edit-data-layout", "update-chart"],
+      "invariants": ["source workbook values are unchanged", "chart interpretation follows selected layout"],
+      "test_ideas": ["add/remove category and series", "optional label rows", "100-percent row", "transpose twice"],
+      "source_refs": ["TC-MANUAL-EXCEL-LINKS"],
+      "applies_to": ["excel-linked-elements"]
+    },
+    {
+      "behavior_id": "TC-DATASHEET-FORMATTING",
+      "domain": "data-formatting",
+      "statement_ru": "Для поддерживаемых features формат number/date, font и fill может быть взят из datasheet/Excel; внешние изменения проявляются при update link, а условное форматирование имеет явно документированные ограничения.",
+      "states": ["product-format", "datasheet-format", "external-format-pending", "external-format-applied"],
+      "events": ["choose-datasheet-format", "change-excel-format", "update-link", "override-feature-format"],
+      "invariants": ["editor/datasheet read-back preserves supported source format", "unsupported formatting is not inferred as supported"],
+      "test_ideas": ["General/Number/Date/Time/Percent/Currency", "decimal and thousands separators", "font/fill", "conditional formatting refresh"],
+      "source_refs": ["TC-MANUAL-FORMATTING", "TC-MANUAL-LABELS", "MS-EXCEL-NUMBER-FORMATS"],
+      "applies_to": ["formatted-data-elements"]
+    },
+    {
+      "behavior_id": "TC-SELECTION-CONTEXT-KEYBOARD",
+      "domain": "interaction",
+      "statement_ru": "Контекстное меню зависит от выбранного feature, multi-selection применяет допустимые общие команды, а keyboard paths обеспечивают выбор, удаление, текстовое редактирование и управление annotations.",
+      "states": ["chart-selected", "feature-selected", "multi-selected", "text-edit"],
+      "events": ["right-click", "additive-select", "ctrl-a", "tab-navigation", "delete", "f2", "escape"],
+      "invariants": ["actions are scoped to selection", "cancel does not mutate document"],
+      "test_ideas": ["mixed selection", "repeated Ctrl+A", "Esc from context menu", "Windows/Mac shortcut mapping"],
+      "source_refs": ["TC-MANUAL-KEYBOARD"],
+      "applies_to": ["interactive-elements"]
+    },
+    {
+      "behavior_id": "TC-PERSISTENCE-COMPATIBILITY",
+      "domain": "persistence",
+      "statement_ru": "Диаграмма сохраняет редактируемое состояние после save/reopen; без активной надстройки презентация остаётся представима обычными PowerPoint shapes, но редактирование вне надстройки является отдельным compatibility path.",
+      "states": ["editable-with-addin", "saved", "reopened", "viewable-without-addin", "externally-edited"],
+      "events": ["save", "close", "reopen", "deactivate-addin", "edit-in-powerpoint", "reactivate-addin"],
+      "invariants": ["presentation remains viewable", "supported metadata survives ordinary save/reopen"],
+      "test_ideas": ["save/reopen after every feature state", "copy slide", "open without add-in", "reimport/recovery decision"],
+      "source_refs": ["TC-MANUAL-COMPATIBILITY", "MS-PRESENTATIONML-STRUCTURE"],
+      "applies_to": ["powerpoint-elements"]
+    },
+    {
+      "behavior_id": "TC-CHART-FEATURE-INVENTORY",
+      "domain": "coverage-inventory",
+      "statement_ru": "Официальный manual группирует покрытие по data entry, external links, количественным chart types, axes, legends, labels, annotations, data tables, styling и automation; этот перечень используется как источник audit questions, а не как требование полного feature parity.",
+      "states": ["inventory-unmapped", "supported", "unsupported", "unknown", "mapped-to-tests"],
+      "events": ["audit-ui", "compare-source", "confirm-product-scope", "map-test"],
+      "invariants": ["every discovered target feature has a scope status", "unsupported reference features are not counted as target gaps"],
+      "test_ideas": ["UI/source/reference three-way inventory", "role/platform availability", "trace every supported behavior to test and evidence"],
+      "source_refs": ["TC-MANUAL-OVERVIEW"],
+      "applies_to": ["reference-oriented-chart-products"]
+    },
+    {
+      "behavior_id": "TC-CHART-DATA-TABLE-LIFECYCLE",
+      "domain": "data-table",
+      "statement_ru": "Для поддерживаемых типов данные могут быть представлены одновременно chart и table; строки/столбцы перемещаются между представлениями, а grouping, independent resize и compatibility составляют отдельные состояния.",
+      "states": ["chart-only", "chart-with-table-grouped", "ungrouped", "data-moved-to-table", "data-moved-to-chart"],
+      "events": ["enable-data-table", "move-row", "move-column", "ungroup", "resize", "save", "reopen"],
+      "invariants": ["data is not lost when moved between supported representations", "grouped layout updates coherently"],
+      "test_ideas": ["each supported chart type", "move there and back", "save/reopen grouped and ungrouped", "open in older/incompatible state"],
+      "source_refs": ["TC-MANUAL-DATA-TABLES"],
+      "applies_to": ["charts-with-data-tables"]
+    },
+    {
+      "behavior_id": "TC-STYLE-SCHEME-LIFECYCLE",
+      "domain": "styling",
+      "statement_ru": "Chart color scheme assigns fills deterministically across series, repeats when the palette is exhausted and can reverse stacking order; per-feature overrides and source-derived formatting form distinct states.",
+      "states": ["theme-scheme", "alternate-scheme", "reversed-scheme", "datasheet-derived", "feature-override"],
+      "events": ["change-scheme", "add-series", "remove-series", "reverse-order", "use-datasheet-fill", "override-fill"],
+      "invariants": ["scheme assignment is deterministic after series changes", "explicit feature override remains distinguishable from automatic scheme"],
+      "test_ideas": ["series count below/equal/above palette", "add-remove-restore series", "theme change", "save/reopen"],
+      "source_refs": ["TC-MANUAL-FORMATTING"],
+      "applies_to": ["multi-series-charts"]
+    },
+    {
+      "behavior_id": "TC-CROSS-PLATFORM-AND-AUTOMATION",
+      "domain": "platform",
+      "statement_ru": "Основной пользовательский workflow поддерживается на Windows и Mac с различиями shortcuts; COM API является Windows-only и не должен использоваться как кроссплатформенный oracle UI.",
+      "states": ["windows-ui", "mac-ui", "windows-api"],
+      "events": ["run-common-scenario", "use-platform-shortcut", "invoke-api"],
+      "invariants": ["common document result is portable where feature parity is claimed", "platform-specific controls remain explicit"],
+      "test_ideas": ["portable PPTX round-trip", "shortcut equivalence", "API-created versus UI-created output"],
+      "source_refs": ["TC-MANUAL-KEYBOARD", "TC-MANUAL-COMPATIBILITY", "TC-MANUAL-API", "TC-MANUAL-CONTEXT-MENU", "MS-OFFICE-ADDINS-PLATFORMS"],
+      "applies_to": ["cross-platform-office-addins"]
+    }
+  ]
+}

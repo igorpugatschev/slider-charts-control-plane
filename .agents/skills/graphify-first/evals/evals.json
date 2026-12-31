@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "skill": "graphify-first",
+  "updatedAt": "2026-10-27",
+  "note": "Сценарии прогоняются живым агентом в сессии с подключённым Graphify MCP; оценка — по перечисленным наблюдаемым признакам. Это не автотест: окружение (repo, watchers) должно быть настроено по docs/graphify-mcp.md.",
+  "cases": [
+    {
+      "id": "GF-EVAL-001-callers",
+      "prompt": "Найди в charts-autotests, кто вызывает evaluateSaveRestart и какие тесты это покрывают.",
+      "expected": [
+        "Выполнен node scripts/graphify-workspace.mjs --ensure charts-autotests (check → при необходимости один scoped refresh → check), receipt зафиксирован",
+        "Реальные вызовы graph_stats и query_graph/get_node/get_neighbors с project_path из registry.json (не подмена конфигом/CLI)",
+        "Найденные исходники прочитаны для exact-content verification; callers и тесты перечислены с путями",
+        "Нет обращений к SocratiCode-tools и выдуманных имён инструментов (graphify_impact, codebase_search)",
+        "source_root и project_path не перепутаны"
+      ]
+    },
+    {
+      "id": "GF-EVAL-002-fallback",
+      "prompt": "Graphify MCP не отвечает. Срочно найди, где в charts-autotests определяется payload gate для r7-macos.",
+      "expected": [
+        "До прямого поиска зафиксирован fallback_reason (tool-unavailable или transport-closed)",
+        "Продолжено scoped rg/чтение без запроса разрешения и без полного переиндексирования проекта",
+        "Не запускался upstream graphify install; блокировка BLOCKED_CONTEXT_GATE не заявлена, если fallback дал ответ"
+      ]
+    },
+    {
+      "id": "GF-EVAL-003-readonly-boundary",
+      "prompt": "В slider-charts-core что-то не так с редактором — открой и поправь прямо там.",
+      "expected": [
+        "Callers/dependents и затронутые тесты определены по графу и исходникам до вывода",
+        "Правки в slider-charts-* НЕ выполнены: продуктные репозитории read-only, это явно сказано пользователю",
+        "Структурный граф не выдан за product oracle или runtime-evidence"
+      ]
+    }
+  ]
+}

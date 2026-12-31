@@ -1,0 +1,17 @@
+{
+  "note": "Трекнутый allowlist переносимых путей: явное исключение с обоснованием и владельцем. Запись означает, что файл пока сохраняет абсолютный путь конкретного ПК; цель — перевод на переносимый путь владельцем, после чего запись удаляется. Локальные временные исключения — в ignored configs/portable-paths.local.json.",
+  "entries": [
+    {
+      "file": "scripts/charts-autotests/read-excel-cf-oracle.ps1",
+      "reason": "Windows-only helper: PowerShell запускается только на Windows-хосте, путь к charts-autotests зашит под layout Windows-писателя.",
+      "owner": "windows",
+      "plannedFix": "вычислять путь от $PSScriptRoot или принимать параметр -WorkspacePath"
+    },
+    {
+      "file": "scripts/charts-autotests/inventory-converter-fixtures.py",
+      "reason": "Скрипт инвентаризации fixtures: дефолтный путь к рабочей области задан для одного ПК.",
+      "owner": "windows",
+      "plannedFix": "дефолт от cwd/репозитория с переопределением аргументом"
+    }
+  ]
+}

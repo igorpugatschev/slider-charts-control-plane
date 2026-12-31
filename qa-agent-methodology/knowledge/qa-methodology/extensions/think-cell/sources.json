@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-08-14",
+  "sources": [
+    {
+      "source_id": "TC-MANUAL-OVERVIEW",
+      "title": "think-cell User Manual overview",
+      "url": "https://www.think-cell.com/en/resources/manual/overview",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["chart inventory", "data entry", "data links", "chart features", "automation"]
+    },
+    {
+      "source_id": "TC-MANUAL-COLUMN-LINE-AREA",
+      "title": "Column, line, and area charts",
+      "url": "https://www.think-cell.com/en/resources/manual/column-line-area-charts",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["column and bar variants", "segment order", "gaps", "chart type conversion"]
+    },
+    {
+      "source_id": "TC-MANUAL-AXES",
+      "title": "Axes",
+      "url": "https://www.think-cell.com/en/resources/manual/axes",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["axis scale", "axis type", "logarithmic constraints", "breaks"]
+    },
+    {
+      "source_id": "TC-MANUAL-LABELS",
+      "title": "Chart labels",
+      "url": "https://www.think-cell.com/en/resources/manual/textlabels",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["automatic placement", "number formats", "label content", "custom text state"]
+    },
+    {
+      "source_id": "TC-MANUAL-ANNOTATIONS",
+      "title": "Chart annotations",
+      "url": "https://www.think-cell.com/en/resources/manual/chartdecorations",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["difference arrows", "CAGR", "value lines", "connectors"]
+    },
+    {
+      "source_id": "TC-MANUAL-EXCEL-LINKS",
+      "title": "Excel data links",
+      "url": "https://www.think-cell.com/en/resources/manual/exceldatalinks",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["linked ranges", "transpose", "data layout", "duplicate sources"]
+    },
+    {
+      "source_id": "TC-MANUAL-MANAGE-LINKS",
+      "title": "Manage data links",
+      "url": "https://www.think-cell.com/en/resources/manual/manage-data-links",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["update", "revert", "automatic update", "disconnect", "restore", "break link"]
+    },
+    {
+      "source_id": "TC-MANUAL-FORMATTING",
+      "title": "Format and style elements in think-cell Charts",
+      "url": "https://www.think-cell.com/en/resources/manual/format-and-style-charts",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["datasheet number/date format", "font", "fill", "conditional formatting limitations"]
+    },
+    {
+      "source_id": "TC-MANUAL-KEYBOARD",
+      "title": "Keyboard and mouse shortcuts",
+      "url": "https://www.think-cell.com/en/resources/manual/keyboardshortcuts",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["selection", "delete", "text edit", "annotation keyboard actions", "Windows and Mac differences"]
+    },
+    {
+      "source_id": "TC-MANUAL-SLIDE-WORKBOOKS",
+      "title": "Slide workbooks",
+      "url": "https://www.think-cell.com/en/resources/manual/slide-workbooks",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["embedded workbook", "datasheet fallback", "copy slide", "remove workbook"]
+    },
+    {
+      "source_id": "TC-MANUAL-DATA-TABLES",
+      "title": "Charts with data tables",
+      "url": "https://www.think-cell.com/en/resources/manual/charts-with-data-tables",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["chart/table grouping", "move series and categories", "compatibility"]
+    },
+    {
+      "source_id": "TC-MANUAL-CONTEXT-MENU",
+      "title": "Context menu",
+      "url": "https://www.think-cell.com/en/resources/manual/context-menu",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["selection-specific commands", "multi-selection", "cancel"]
+    },
+    {
+      "source_id": "TC-MANUAL-COMPATIBILITY",
+      "title": "Installation and updates",
+      "url": "https://www.think-cell.com/en/resources/manual/installation",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["Windows and Mac support", "deactivation", "plain PowerPoint representation"]
+    },
+    {
+      "source_id": "TC-MANUAL-API",
+      "title": "think-cell API",
+      "url": "https://www.think-cell.com/en/resources/manual/api",
+      "publisher": "think-cell Software GmbH",
+      "source_type": "official_manual",
+      "oracle_role": "product-contract-external",
+      "scope": ["Windows COM API", "UpdateBatch", "PresentationFromTemplate"]
+    },
+    {
+      "source_id": "TC-GITHUB-ORG",
+      "title": "think-cell repositories",
+      "url": "https://github.com/orgs/think-cell/repositories",
+      "publisher": "think-cell",
+      "source_type": "official_github_organization",
+      "oracle_role": "supporting-evidence",
+      "scope": ["public engineering libraries and tooling"],
+      "limitations": ["No public think-cell Charts product source was found; do not infer chart behavior from these repositories."]
+    },
+    {
+      "source_id": "MS-EXCEL-NUMBER-FORMATS",
+      "title": "Available number formats in Excel",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/available-number-formats-in-excel",
+      "publisher": "Microsoft",
+      "source_type": "platform_documentation",
+      "oracle_role": "supporting-evidence",
+      "scope": ["General", "Number", "Currency", "Accounting", "Date", "Time", "Percentage", "Fraction", "Scientific", "Text", "Custom"]
+    },
+    {
+      "source_id": "MS-POWERPOINT-EXCEL-LINK",
+      "title": "Insert and update Excel data in PowerPoint",
+      "url": "https://support.microsoft.com/en-us/powerpoint/insert-and-update-excel-data-in-powerpoint",
+      "publisher": "Microsoft",
+      "source_type": "platform_documentation",
+      "oracle_role": "supporting-evidence",
+      "scope": ["link", "embed", "keep source formatting", "update link"]
+    },
+    {
+      "source_id": "MS-PRESENTATIONML-STRUCTURE",
+      "title": "Structure of a PresentationML document",
+      "url": "https://learn.microsoft.com/en-us/office/open-xml/presentation/structure-of-a-presentationml-document",
+      "publisher": "Microsoft",
+      "source_type": "platform_documentation",
+      "oracle_role": "supporting-evidence",
+      "scope": ["presentation parts", "slides", "themes", "shapes", "pictures", "tables"]
+    },
+    {
+      "source_id": "MS-OFFICE-ADDINS-PLATFORMS",
+      "title": "Build Excel add-ins with Office Add-ins",
+      "url": "https://learn.microsoft.com/en-us/office/dev/add-ins/excel/excel-add-ins-overview",
+      "publisher": "Microsoft",
+      "source_type": "platform_documentation",
+      "oracle_role": "supporting-evidence",
+      "scope": ["Office Add-ins", "COM and VSTO platform distinction"]
+    }
+  ]
+}

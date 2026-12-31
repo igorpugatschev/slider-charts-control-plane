@@ -1,0 +1,926 @@
+{
+  "task_id": "28142",
+  "package_version": "11.0.1",
+  "package_name": "Setup_SliderR7 (1).exe",
+  "package_sha256": "5ea4def028783017d927aa5ff7f4ee28877d4b639e709a7243d1e7ba4a789a45",
+  "msi_product_code": "{4C6801C0-BA27-4038-9229-7D244EA07479}",
+  "msi_sha512": "64653f2d8a4255d0249b3025c1bea12507cb66c58acf73293f1b0d5e0f4025f06ecc6704cacef128da72d516f46d5749fbedd0667c05d790f0bcba85b8df3572",
+  "compared_files": 203,
+  "differences": [],
+  "verified_at": "2026-09-06T09:44:11.010Z",
+  "plugin_guid": "{CBDE4269-B6EB-4EDE-82F4-0DC75A77D64E}",
+  "frames": [
+    {
+      "path": "plugin-loader.html",
+      "scripts": [
+        "vendor/sheetjs/xlsx.full.min.js",
+        "scripts/lib-polyfill.js",
+        "scripts/654.js",
+        "scripts/883.js",
+        "scripts/413.js",
+        "scripts/24.js",
+        "scripts/305.js",
+        "scripts/366.js",
+        "scripts/plugin-loader.js"
+      ]
+    },
+    {
+      "path": "plugins/main/index.html",
+      "scripts": [
+        "vendor/luckysheet/plugins/js/plugin.js",
+        "vendor/luckysheet/luckysheet.umd.js",
+        "vendor/sheetjs/xlsx.full.min.js",
+        "scripts/lib-polyfill.js",
+        "scripts/654.js",
+        "scripts/883.js",
+        "scripts/413.js",
+        "scripts/24.js",
+        "scripts/305.js",
+        "scripts/581.js",
+        "scripts/366.js",
+        "scripts/368.js",
+        "scripts/plugin-main.js"
+      ]
+    }
+  ],
+  "loaded_files": [
+    {
+      "path": "plugin-loader.html",
+      "sha256": "ec7774eb05567c4eea6f3f8eaf3485277515a4a7221434bbace38d1446134bf5"
+    },
+    {
+      "path": "plugins/main/index.html",
+      "sha256": "77849c7490557d0fa034cfe82da3f7e0a4474a9ca83967526a76c50091996a41"
+    },
+    {
+      "path": "scripts/24.js",
+      "sha256": "3fb9cce29266b66aff6599fb759d10877e424c8e0e2c2bfdc574ae9d058f508e"
+    },
+    {
+      "path": "scripts/305.js",
+      "sha256": "0d8cab8de2a88ef757898bbfb47386d2cd2c5982c761393325d804c7740b1487"
+    },
+    {
+      "path": "scripts/366.js",
+      "sha256": "4e9acf6c081839b417a7d8b88ee0356fb19ffcf20a64591c1b3efaa6a9e17e15"
+    },
+    {
+      "path": "scripts/368.js",
+      "sha256": "ccf99c73295612de947f297116d2b85fb9b5e66bad8f0de3658569ccdb840dff"
+    },
+    {
+      "path": "scripts/413.js",
+      "sha256": "1aae4ee3fc3d6e644fae2cf392f28008cbc5647cb89bbcc4c2fdff5e2a7d4afd"
+    },
+    {
+      "path": "scripts/581.js",
+      "sha256": "7a3123a993d213c616fd52249edbc5569d51a81f627ee67d1af61d3f7d2f4ef2"
+    },
+    {
+      "path": "scripts/654.js",
+      "sha256": "3c0b72c53014e05ecaefb24b21caf06303cdc68d1931a64c3357af6e6ca8d87e"
+    },
+    {
+      "path": "scripts/883.js",
+      "sha256": "82c4195b814f9860bc74d4ff705b2b049b33653cce2472e91f9861a35dae207d"
+    },
+    {
+      "path": "scripts/lib-polyfill.js",
+      "sha256": "e8676be072b30c4e69082ceadca7e8961cc5f3f14810c339ce8ae74e9f5c88bc"
+    },
+    {
+      "path": "scripts/plugin-loader.js",
+      "sha256": "9d968fd7cfff66aa3b704446e7ffb9c404892d3c13c3d30c7cba8f62f2be1188"
+    },
+    {
+      "path": "scripts/plugin-main.js",
+      "sha256": "17b0555f0acf407ad488a2ffcf7a63a50746f6bc14918850b6a01c66661571df"
+    },
+    {
+      "path": "vendor/luckysheet/luckysheet.umd.js",
+      "sha256": "31849986ede012df3b45805ba587db7fedec62f7ea79b59b948d331a693e028c"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/js/plugin.js",
+      "sha256": "d62f18154760f89e03686c02d758799a778b3d7e2d8b2723d9720a7ec2ad2b66"
+    },
+    {
+      "path": "vendor/sheetjs/xlsx.full.min.js",
+      "sha256": "e47dba0cf195ff5c66fd3c4d33a8f194542b708fa3df5c795579a643b3627cdf"
+    }
+  ],
+  "package_files": [
+    {
+      "path": "config.json",
+      "sha256": "01c62436090fc3aee5f69336164d359a736c5c51bf48f35463bf8df77d84488d"
+    },
+    {
+      "path": "fonts/Nunito-Bold.ttf",
+      "sha256": "f922b74ed5cca7c8675d352fd5ed197e0f38b3ac4a427c15b7a3db039dc6294c"
+    },
+    {
+      "path": "fonts/Nunito-Regular.ttf",
+      "sha256": "880ead818af373b0da8c2a3e493f7d0a9c1db149a67a867b04f0952c475d667a"
+    },
+    {
+      "path": "plugin-loader.html",
+      "sha256": "ec7774eb05567c4eea6f3f8eaf3485277515a4a7221434bbace38d1446134bf5"
+    },
+    {
+      "path": "plugins/account-info/config.json",
+      "sha256": "2078976fbf8c43d557bcb25770496886d482ee4a14db29d272a2193629d69fc2"
+    },
+    {
+      "path": "plugins/account-info/index.html",
+      "sha256": "b217280b20a0ce2c38596bd5a6f37bb002758273ffa1bb05ea8ccff653bfdd7d"
+    },
+    {
+      "path": "plugins/copy-style/config.json",
+      "sha256": "62a0347007513493790d82abb1540f6c4ccdedae968de078011bcd1dbabb6b02"
+    },
+    {
+      "path": "plugins/copy-style/index.html",
+      "sha256": "174bed3e5a3a2a4e3cff68ba70f8b856af4fed12a37e5449ae24a9b62e883098"
+    },
+    {
+      "path": "plugins/data-links-manager/config.json",
+      "sha256": "cf6ea16c8957f260c5c89d1a67c9c2a8b527a08955f4892def14b2b13a185ad1"
+    },
+    {
+      "path": "plugins/data-links-manager/index.html",
+      "sha256": "99a5971956f4f9be99d5061d6d18f5e358fb8251db285bdd72d19b24196cd593"
+    },
+    {
+      "path": "plugins/main/config.json",
+      "sha256": "19928a3ad6b9762760e365aed37971bb874c315bf7ca8ef0499d3730cb7a0e54"
+    },
+    {
+      "path": "plugins/main/index.html",
+      "sha256": "77849c7490557d0fa034cfe82da3f7e0a4474a9ca83967526a76c50091996a41"
+    },
+    {
+      "path": "plugins/migrate-from-ms-office/config.json",
+      "sha256": "f849e21a62e5e53a8df6aa9b4e7c997d8a3bec111bf279bee516f841adf445d1"
+    },
+    {
+      "path": "plugins/migrate-from-ms-office/index.html",
+      "sha256": "d401638c87edf15bbe714b6e784ba88c20aecaa8e9825cea81ea1657658cd783"
+    },
+    {
+      "path": "plugins/table/config.json",
+      "sha256": "75b4de6a8d099d7d4823aa62003d3a739489218b92435d923610bf89649b1dfb"
+    },
+    {
+      "path": "plugins/table/index.html",
+      "sha256": "47a70cf8f218cfaedd8e6f423b465b218ec043b5ba644fd97b76254ef72d2b71"
+    },
+    {
+      "path": "plugins/update-all/config.json",
+      "sha256": "5ed145710ec4252fad5fdd6ca056a384cdced94854b866dbe0b85a4cf0e6578c"
+    },
+    {
+      "path": "plugins/update-all/index.html",
+      "sha256": "7e52e763557a89050b0f23dbaf5c124848f7751b572460990a75835c177ea4c5"
+    },
+    {
+      "path": "resources/img/icon.png",
+      "sha256": "d51483f5070fd1d96da5f773a90e4dc899514e65684d09e94770d253c108d9aa"
+    },
+    {
+      "path": "resources/loader.gif",
+      "sha256": "ba581d22d1cb4223f72b570658a16d5541c63ea26304799928cb52ede42a7542"
+    },
+    {
+      "path": "resources/store/icons/icon.png",
+      "sha256": "d51483f5070fd1d96da5f773a90e4dc899514e65684d09e94770d253c108d9aa"
+    },
+    {
+      "path": "resources/svg/animated_background.svg",
+      "sha256": "47cafe5f9f5743b74f4c5c8da33d79b3f9e66151cd04e4a8c0dff60c00ed9a6c"
+    },
+    {
+      "path": "resources/svg/charts/previews/100percent.svg",
+      "sha256": "8816271457b3685fb6e1be82d911771266588efff875960ee5e934315e5c0d8c"
+    },
+    {
+      "path": "resources/svg/charts/previews/100percentArea.svg",
+      "sha256": "1615385b3e475c53987067681bff145c0389e519b068d2f8d3ba5c45ba2e8323"
+    },
+    {
+      "path": "resources/svg/charts/previews/100percentArea_gradient.svg",
+      "sha256": "89cfc8f0670df2e136e0913b0c54de9ee7eba8acfed9c5d3a140cff06af76906"
+    },
+    {
+      "path": "resources/svg/charts/previews/100percentArea_mono.svg",
+      "sha256": "fc6937f1a1b73f327f9e98b173fac3e3f89f078e2b89c50479a654378f3fe667"
+    },
+    {
+      "path": "resources/svg/charts/previews/100percentArea_smooth.svg",
+      "sha256": "2ed6295e0fb65e828e02785ca9e2570ac8519eddd134a7b144c559e31290b7aa"
+    },
+    {
+      "path": "resources/svg/charts/previews/100percentArea_smooth_gradient.svg",
+      "sha256": "13c3e74e3219d847c1cc4c7c40183cce44d950436e7ae4bb572a6faca3a039f3"
+    },
+    {
+      "path": "resources/svg/charts/previews/100percent_gradient.svg",
+      "sha256": "8c3aa41b9292cf8ec391554c37e5e5bb4780cde3428e9a679684a6c1d8386b00"
+    },
+    {
+      "path": "resources/svg/charts/previews/100percent_mono.svg",
+      "sha256": "192d0bebc022007669c11e3a474bdd09df2ad1a24b110f1e8701e0c68eaaf887"
+    },
+    {
+      "path": "resources/svg/charts/previews/100percent_smooth.svg",
+      "sha256": "9865cbefa28ec40ef50d76544eb78f31bbcd8bcdea8f4c9ec5dd4c066bdf7da1"
+    },
+    {
+      "path": "resources/svg/charts/previews/100percent_smooth_gradient.svg",
+      "sha256": "3f67d05b0ff88f408736439703885f95f23338cbd9e4fff4e5b125d376aef66a"
+    },
+    {
+      "path": "resources/svg/charts/previews/area.svg",
+      "sha256": "48631d74cfd15f3a8d4c87c6858642b28ade92fbd49b70bc5305c73df986b983"
+    },
+    {
+      "path": "resources/svg/charts/previews/areaUnstacked.svg",
+      "sha256": "a56c342c62ff77e85ae231827f96bc893663b64189bd22cbcac9e1e92428b27d"
+    },
+    {
+      "path": "resources/svg/charts/previews/areaUnstacked_gradient.svg",
+      "sha256": "3ef6614109c95defa641f7af2771536ccb88c1ec351402518807deceb52b1a37"
+    },
+    {
+      "path": "resources/svg/charts/previews/areaUnstacked_mono.svg",
+      "sha256": "98acef68b5b0036b02dbf43fb0ebf1b860aa4b9d2fc31cec2dd793ed281c185b"
+    },
+    {
+      "path": "resources/svg/charts/previews/areaUnstacked_smooth.svg",
+      "sha256": "0a1e46e6fdbd1c6f115f305d5a85e02ffd5fab1d2a4423a93fe4a7eee161a538"
+    },
+    {
+      "path": "resources/svg/charts/previews/areaUnstacked_smooth_gradient.svg",
+      "sha256": "1aff9bed2d14ab8cda27df85ca439e488b78b15f68fde73bbac3c4e029321e41"
+    },
+    {
+      "path": "resources/svg/charts/previews/area_gradient.svg",
+      "sha256": "2afa45f53bf1d4d144c6e738ccc31fc09607a3c85ad25c1ff3d32eed41cc2ef5"
+    },
+    {
+      "path": "resources/svg/charts/previews/area_mono.svg",
+      "sha256": "26ea188e1fda7c990877767d9e4f9777287b8617d15c50b3a440f5199b295959"
+    },
+    {
+      "path": "resources/svg/charts/previews/area_smooth.svg",
+      "sha256": "e6d4bc197b524949aeb92194322fcbab016c0f14b04eddf227d64eaee834396c"
+    },
+    {
+      "path": "resources/svg/charts/previews/area_smooth_gradient.svg",
+      "sha256": "67aeeb7c0dc3b0a01c2a550aec6cf099d7de1a4302348941bf15993d71d69f9e"
+    },
+    {
+      "path": "resources/svg/charts/previews/bar.svg",
+      "sha256": "05602b2a732ffd18413637dac9412befe193c99750f5f7824c5418159e6e8bff"
+    },
+    {
+      "path": "resources/svg/charts/previews/bar_gradient.svg",
+      "sha256": "de8c8b1ecdc046fdc59897c26d2710d277496ae1ae1f2a7de2c25c90bceaadb0"
+    },
+    {
+      "path": "resources/svg/charts/previews/bar_mono.svg",
+      "sha256": "b506a1d741a01be466a47a4f0761b4508e9bc6b030bc3b7dd9d28befd6ce1bec"
+    },
+    {
+      "path": "resources/svg/charts/previews/bar_smooth.svg",
+      "sha256": "95ecbb294053c13c681879859b6f31fdfb252dbccca480328606e49fa0f98aab"
+    },
+    {
+      "path": "resources/svg/charts/previews/bar_smooth_gradient.svg",
+      "sha256": "1318c65a89d5870f4a50a2e13478754fd789b2c05f33915da3f574052d5c0d31"
+    },
+    {
+      "path": "resources/svg/charts/previews/bubble.svg",
+      "sha256": "6658f7ca9d3d15d7e8a48f429c86e85c3e2e76b080edafb238d4d1050201e61d"
+    },
+    {
+      "path": "resources/svg/charts/previews/bubble_gradient.svg",
+      "sha256": "ff5512b48beccfd7ac96e0d04771fa46062e2e7d5eef9ecfb5fce84725060aef"
+    },
+    {
+      "path": "resources/svg/charts/previews/bubble_mono.svg",
+      "sha256": "584a0e18e5471f2db70c5cbb60836283341b3664668ea5b3fb33edb65871d2a5"
+    },
+    {
+      "path": "resources/svg/charts/previews/butterflyBar.svg",
+      "sha256": "ad6e579097204d3d644126aeff20fa9bd9858639a768861930fcc7c71f14ccbf"
+    },
+    {
+      "path": "resources/svg/charts/previews/butterflyBar_gradient.svg",
+      "sha256": "c20e3a08b918939d1090a6f363091a371711017e3bb28202a3ad0519d46c2572"
+    },
+    {
+      "path": "resources/svg/charts/previews/butterflyBar_mono.svg",
+      "sha256": "d50d0e3a5345ace790134f01dd51d19b7288e595e466ce35fc53879736aaeaa1"
+    },
+    {
+      "path": "resources/svg/charts/previews/butterflyBar_smooth.svg",
+      "sha256": "10670a4c65ed6eef0a0017f92c2c45fa35f02ee043c9c4a6b043d04753e314fc"
+    },
+    {
+      "path": "resources/svg/charts/previews/butterflyBar_smooth_gradient.svg",
+      "sha256": "cb8abb45c211974928d1d62ef99f28e563049c581888bb827ba0bcc1afc61f25"
+    },
+    {
+      "path": "resources/svg/charts/previews/compositeBar.svg",
+      "sha256": "1b99419ec25576218a3d5bca8fde3bb52bb0e7389d8f8033c6580b803bb1291a"
+    },
+    {
+      "path": "resources/svg/charts/previews/compositeBar_gradient.svg",
+      "sha256": "1053c621a73524ae21cbf52d7cd0d39da1ae6567827a9b85fd981151da467fe8"
+    },
+    {
+      "path": "resources/svg/charts/previews/compositeBar_mono.svg",
+      "sha256": "a55f6d8ee71d33251428ab2ba505ed086fcbbe9b5533b015cd15e763661da922"
+    },
+    {
+      "path": "resources/svg/charts/previews/compositeBar_smooth.svg",
+      "sha256": "b7c391bb90720ff67b9bba103ce28b260c9229a0ae1e1a4eeec99611eaa95726"
+    },
+    {
+      "path": "resources/svg/charts/previews/compositeBar_smooth_gradient.svg",
+      "sha256": "c28d230dac96f14de6c85e1f199fb3eeca9d2f0b44ec79723fb130de67e4e166"
+    },
+    {
+      "path": "resources/svg/charts/previews/compositeGroupedBar.svg",
+      "sha256": "aef556f15a4cee892626467da6fcd5b63968713586918cf0c1ece79ce9ce8c05"
+    },
+    {
+      "path": "resources/svg/charts/previews/compositeGroupedBar_gradient.svg",
+      "sha256": "0f08a88aaccc46560561e5dfb8ccc4586b81eda8bacfdb861f34a17d81f37c15"
+    },
+    {
+      "path": "resources/svg/charts/previews/compositeGroupedBar_mono.svg",
+      "sha256": "9e2cf989e7b5839158d2612a85909826da62cac54f61673dc7dc02423bde07e7"
+    },
+    {
+      "path": "resources/svg/charts/previews/compositeGroupedBar_smooth.svg",
+      "sha256": "8913733bacb1be7733c7f2fd099486d3b38965248cf0b4e8639d44d46fe97833"
+    },
+    {
+      "path": "resources/svg/charts/previews/compositeGroupedBar_smooth_gradient.svg",
+      "sha256": "09872a78b0628f812dbcc2517da6570662c8ff1d5e3a42e02be0eaffb855c471"
+    },
+    {
+      "path": "resources/svg/charts/previews/doughnut.svg",
+      "sha256": "3aea115a7d19413a9e667983c131d3f8b0e17e43df2964be20d0ff332f2ea31a"
+    },
+    {
+      "path": "resources/svg/charts/previews/doughnut_gradient.svg",
+      "sha256": "95ccdc03c38720228304512b71fca5a22699fa08f2c46cf1c5938c283ec0678c"
+    },
+    {
+      "path": "resources/svg/charts/previews/doughnut_mono.svg",
+      "sha256": "6dd303386c77b2e567dee3b07f827e723e031ca009e025fc3230d590ec1650ee"
+    },
+    {
+      "path": "resources/svg/charts/previews/gantt.svg",
+      "sha256": "dbf7ac6558c18c56710e4f75fd16b64537de15badea41600e0fe2a25a9b159ae"
+    },
+    {
+      "path": "resources/svg/charts/previews/gantt_gradient.svg",
+      "sha256": "c09c223aac6f88b64c7dabeb9b12c06f7b6e235672a48b0d8f3b7a2564c0cdee"
+    },
+    {
+      "path": "resources/svg/charts/previews/gantt_mono.svg",
+      "sha256": "e6d5d2c58c01415c5061ce15d7b8d217bafe1d91da7ba5380bf0962827b91d73"
+    },
+    {
+      "path": "resources/svg/charts/previews/gantt_smooth.svg",
+      "sha256": "8a03efc64d9e3e56da334647b8489cb69a8eb8edaf425e2b2a2ac0ce36ca872c"
+    },
+    {
+      "path": "resources/svg/charts/previews/gantt_smooth_gradient.svg",
+      "sha256": "d53a14d98674c2058ef88a3b4fbaff3f243cd7618c931c3eb8a507cb9b1d0320"
+    },
+    {
+      "path": "resources/svg/charts/previews/groupedBar.svg",
+      "sha256": "b04e2ef7de7380d1bd8f40b242ae2fef62ac03d1e6b3b44ac0a46b680beb68e8"
+    },
+    {
+      "path": "resources/svg/charts/previews/groupedBar_gradient.svg",
+      "sha256": "ea7784e6b4ebb8510d8ee7c10b55aefa377025f947caab7bd108dec968348d31"
+    },
+    {
+      "path": "resources/svg/charts/previews/groupedBar_mono.svg",
+      "sha256": "ca2dc05923bc4aed42455a4979186d2415f798cd373cbefc69d2614f8488eca9"
+    },
+    {
+      "path": "resources/svg/charts/previews/groupedBar_smooth.svg",
+      "sha256": "e0fea7d8e89a6eadfea68a15232494bd0c5cfc6a4453f2371bc21aecb6db098f"
+    },
+    {
+      "path": "resources/svg/charts/previews/groupedBar_smooth_gradient.svg",
+      "sha256": "1976dadb65126655e792ec176706d0bb622037a1c19cc3e39b91c931256448a8"
+    },
+    {
+      "path": "resources/svg/charts/previews/line.svg",
+      "sha256": "8ed93df0d6c47c4764775456f104378ab4d0e9e18064d0d530f135653036354c"
+    },
+    {
+      "path": "resources/svg/charts/previews/line_gradient.svg",
+      "sha256": "a5e159dc49182ee833a5ee596cc0f5919c0614ab5cade09ed79bc9a4b503a95c"
+    },
+    {
+      "path": "resources/svg/charts/previews/line_mono.svg",
+      "sha256": "a8977e59ea1d86373c6f48c128e13c39e1a79a3579569e7ba10218fcaad0928f"
+    },
+    {
+      "path": "resources/svg/charts/previews/line_smooth.svg",
+      "sha256": "4887a3292575c4fc938dde56b9b1e3c30b4c7f117fe6d7d3fa67cca1ec1d0686"
+    },
+    {
+      "path": "resources/svg/charts/previews/line_smooth_gradient.svg",
+      "sha256": "1d266392dd1f0b07a1ed636bfa78ca507938cfe49aacf51d0a27c1f127cc84a2"
+    },
+    {
+      "path": "resources/svg/charts/previews/mekko.svg",
+      "sha256": "37a8c0e8b9488e7894d312049459b674001929fad256afcb56fab970addca324"
+    },
+    {
+      "path": "resources/svg/charts/previews/mekkoNonPercent.svg",
+      "sha256": "eec073609cb0dacc081ffe483e948c091ead4259da048745ffe81cdb98edfa13"
+    },
+    {
+      "path": "resources/svg/charts/previews/mekkoNonPercent_gradient.svg",
+      "sha256": "3be25380b1d7064069d9909ab47c916cafd5215047f7ccdb91d9b82cfd5e9c8e"
+    },
+    {
+      "path": "resources/svg/charts/previews/mekkoNonPercent_mono.svg",
+      "sha256": "05c48a29b869d8e3a553444ca469da5efe502a4f8834092ce992fe97c223219d"
+    },
+    {
+      "path": "resources/svg/charts/previews/mekkoNonPercent_smooth.svg",
+      "sha256": "1c3ec425e222b2984e02ba82e9cba26fbca82ea77779b56cef954f368c257fd0"
+    },
+    {
+      "path": "resources/svg/charts/previews/mekkoNonPercent_smooth_gradient.svg",
+      "sha256": "b1d6264219e7f5965d5e6fc8527549b40ee8462634529cceede0a8235c894be9"
+    },
+    {
+      "path": "resources/svg/charts/previews/mekko_gradient.svg",
+      "sha256": "7e398625323656b63902410e9b2de6b5c9e4d35cc44f33b8f35930c1ee71113f"
+    },
+    {
+      "path": "resources/svg/charts/previews/mekko_mono.svg",
+      "sha256": "74c04ee8381752bce6d42d80d3db9b38a713d340a4cabfe4b21e92aa58ebc7a0"
+    },
+    {
+      "path": "resources/svg/charts/previews/mekko_smooth.svg",
+      "sha256": "c603adcc72783f5de2090ea5fd24e29a72f7a0c4f85b53010ff158fbf0df23bf"
+    },
+    {
+      "path": "resources/svg/charts/previews/mekko_smooth_gradient.svg",
+      "sha256": "31579a1eed0b60df90ff855fec6598fc3e6aedf3782248e638eaec06b4a90bc7"
+    },
+    {
+      "path": "resources/svg/charts/previews/pie.svg",
+      "sha256": "8e07d777680172bea83185d60375109bc70c6c7737aecf91f78f487c017b3871"
+    },
+    {
+      "path": "resources/svg/charts/previews/pie_gradient.svg",
+      "sha256": "7272d21abfa80cf888fbf14a9f1064782151a2d17e51feca14e6dc99a0d938c4"
+    },
+    {
+      "path": "resources/svg/charts/previews/pie_mono.svg",
+      "sha256": "9d8228501f719580a2bb2db75d2266d8b485cf44fd76ab43543e986c6510ce54"
+    },
+    {
+      "path": "resources/svg/charts/previews/radar.svg",
+      "sha256": "6d5e9f5a84d0d3d4e59391e0a29ea95a109c326fd98c8e989a8b18c78f3c69ef"
+    },
+    {
+      "path": "resources/svg/charts/previews/radar_gradient.svg",
+      "sha256": "80d93bde547e749a0e5acacc38cbdffcf904c5ebcefba97359609ecb3af8df7d"
+    },
+    {
+      "path": "resources/svg/charts/previews/radar_mono.svg",
+      "sha256": "de9c95dd10b648150a93d61887bae0ace49d04812337376364e5426812123f93"
+    },
+    {
+      "path": "resources/svg/charts/previews/radar_smooth.svg",
+      "sha256": "a6778430c49eda562271950a2eb41e20efd30bc3448c982be54ddb68aa141f8a"
+    },
+    {
+      "path": "resources/svg/charts/previews/radar_smooth_gradient.svg",
+      "sha256": "a23e4ab9cee80d44893a719064ee11dc3a8b034451542922022e3e9c06dbaf1f"
+    },
+    {
+      "path": "resources/svg/charts/previews/scatter.svg",
+      "sha256": "44809735285aaabc0ed21c2ad3c98c2aa5f83e6d1c9dc1fb53ab12284a7ccd7b"
+    },
+    {
+      "path": "resources/svg/charts/previews/scatter_gradient.svg",
+      "sha256": "e55174ce9658ed115412f8cc919f4497536e37be32dfc8dfd65b2ccd15a595ca"
+    },
+    {
+      "path": "resources/svg/charts/previews/scatter_mono.svg",
+      "sha256": "98c21277b14306aa9d708007e244b6919d8b40ce618be635390243fe88764585"
+    },
+    {
+      "path": "resources/svg/charts/previews/waterfall.svg",
+      "sha256": "a556d98577d5b41a8d5d77d54c416839fd284d7c6675f8339ca77bf5b659eb5a"
+    },
+    {
+      "path": "resources/svg/charts/previews/waterfallDesc.svg",
+      "sha256": "6df3e1c2223dc45f2ee49cec0ca2b32911e291516b3764997d3ae0208d3bb878"
+    },
+    {
+      "path": "resources/svg/charts/previews/waterfallDesc_gradient.svg",
+      "sha256": "f64d2a47df6a6bd28dbc130d3a4daeca87ecb0e3aaa040ec79a668848ab9e627"
+    },
+    {
+      "path": "resources/svg/charts/previews/waterfallDesc_mono.svg",
+      "sha256": "7dce008b298189a70d9f761242f314b6e1c96c51f4378c9759e0997e4b550719"
+    },
+    {
+      "path": "resources/svg/charts/previews/waterfallDesc_smooth.svg",
+      "sha256": "dc32d9f57dc6909e98bdada373687c68f4869cf96530e912378385cdc4cbfa10"
+    },
+    {
+      "path": "resources/svg/charts/previews/waterfallDesc_smooth_gradient.svg",
+      "sha256": "dbbeb86877b8eede25c565123220abc113234b89ddec59e2cf21ad2f047b4b18"
+    },
+    {
+      "path": "resources/svg/charts/previews/waterfall_gradient.svg",
+      "sha256": "fb748ab4bb3dcac772a258567149d5d6c3a2e63682af3da44f64d936570dafa8"
+    },
+    {
+      "path": "resources/svg/charts/previews/waterfall_mono.svg",
+      "sha256": "2bc4a37a6941e087e2057d540475ba49525716bb9374ec90f342878c8f701119"
+    },
+    {
+      "path": "resources/svg/charts/previews/waterfall_smooth.svg",
+      "sha256": "0e016cc5ca8ffc81ac321f3d4c866cbe7e3c98765de419c3de773f7f960b0584"
+    },
+    {
+      "path": "resources/svg/charts/previews/waterfall_smooth_gradient.svg",
+      "sha256": "9087094937f7f31dfee3ee9250354f43e83f9742f889a28a9d2d6a658c83d4a9"
+    },
+    {
+      "path": "resources/svg/flags/en.svg",
+      "sha256": "01c23e2d379c5cd687ed790a0d2c8f915ce0d13149e1d92a6f05377902554452"
+    },
+    {
+      "path": "resources/svg/flags/ru.svg",
+      "sha256": "1f39f9d299c239491803b2ebd421d3cbac9e60d71922de282a3010605cd3e0db"
+    },
+    {
+      "path": "resources/svg/language.svg",
+      "sha256": "d5830e4ff4088f660129806d024ea357be85ed1eeb83f00cfa941578340ec190"
+    },
+    {
+      "path": "resources/svg/load_from_cloud.svg",
+      "sha256": "6119c7f7844a3e4fa7aee7e2c7bed6f67fa64f4fb6377a0c571281a6a51aecb8"
+    },
+    {
+      "path": "resources/svg/load_from_disk.svg",
+      "sha256": "7819f34f334cec9e0fab1487a5a3484c7e13776d5041bbaaf765e1ca738ecfcf"
+    },
+    {
+      "path": "resources/svg/save_to_disk.svg",
+      "sha256": "2b06f74910e0c83f1f1f6b33d9474025fb85d1f02cdeb6f4936c8b254763ec50"
+    },
+    {
+      "path": "resources/svg/settings.svg",
+      "sha256": "fcf30c950b5687b734a0dc561ee099d0632c5f04ded0cb73159e5895cc4d9df9"
+    },
+    {
+      "path": "resources/svg/toggle_100_percent_row.svg",
+      "sha256": "aa89f01c5d598410f6cf4079da2737fbd860ee0cd9635bab67b224f0ceae08e5"
+    },
+    {
+      "path": "resources/svg/toggle_row_column.svg",
+      "sha256": "8da46937cc2f58c5b83a8f4d601780e20e0cdfe0a02bb30af7926c8cf090d56b"
+    },
+    {
+      "path": "resources/svg/transpose.svg",
+      "sha256": "aa7e098970d8f16cdf9dd97e6ed0f01a0fccca17048d0d5cd07076542ea93cc7"
+    },
+    {
+      "path": "resources/svg/upload_to_cloud.svg",
+      "sha256": "b2988d65b838f0ebfcfbc5cdb454dd885ccc5eb6556ab793ac610d610316310d"
+    },
+    {
+      "path": "resources/toolbar/data-link-change.svg",
+      "sha256": "dd15896e8e77019f972970c7094280b6231d86d8bf2787b10fee99202aff9950"
+    },
+    {
+      "path": "resources/toolbar/data-link.svg",
+      "sha256": "f07c29eb815f33d038bd2307f0606dd3c738d80395aabcf71e1df3f498d10590"
+    },
+    {
+      "path": "resources/toolbar/format.png",
+      "sha256": "63d1c2066625d75d9b70471fa05d431cfa376a6a09a20fcb6cac96b1a6716712"
+    },
+    {
+      "path": "resources/toolbar/info_version.png",
+      "sha256": "f2f90f809a96d0d5282043d4fa5aede6402fb9d13a9b747deadec383fb0f4e89"
+    },
+    {
+      "path": "resources/toolbar/loading_arrows.png",
+      "sha256": "a6c56a9d5a40a1581fecced232773daab7ad588cb6fe78c30ee03f8db98fa032"
+    },
+    {
+      "path": "resources/toolbar/table.svg",
+      "sha256": "d1c697b91d55bb754e60ed57e913d183a908342f521b81affac007fbb9ee156b"
+    },
+    {
+      "path": "resources/toolbar/update-chart.svg",
+      "sha256": "64ba5c596a470f017345cfd4c11b65ba0dcc30e77d62299a1892a1272125fc85"
+    },
+    {
+      "path": "resources/toolbar/waterfall-chart.png",
+      "sha256": "b04546a540b13225fac84d03ef90fe12e582ccdba31c12b4d4f53bc7e5bb8f40"
+    },
+    {
+      "path": "scripts/24.css",
+      "sha256": "81c0845517f990c89d13a4f69aea0544e50c3d6c1d495b6228016ace4cdfdb0a"
+    },
+    {
+      "path": "scripts/24.js",
+      "sha256": "3fb9cce29266b66aff6599fb759d10877e424c8e0e2c2bfdc574ae9d058f508e"
+    },
+    {
+      "path": "scripts/305.js",
+      "sha256": "0d8cab8de2a88ef757898bbfb47386d2cd2c5982c761393325d804c7740b1487"
+    },
+    {
+      "path": "scripts/366.js",
+      "sha256": "4e9acf6c081839b417a7d8b88ee0356fb19ffcf20a64591c1b3efaa6a9e17e15"
+    },
+    {
+      "path": "scripts/368.js",
+      "sha256": "ccf99c73295612de947f297116d2b85fb9b5e66bad8f0de3658569ccdb840dff"
+    },
+    {
+      "path": "scripts/413.css",
+      "sha256": "a37e3de9382d0b8ca5d00ad630a8abda47cf85e5b2bc1343562b92a237acf760"
+    },
+    {
+      "path": "scripts/413.js",
+      "sha256": "1aae4ee3fc3d6e644fae2cf392f28008cbc5647cb89bbcc4c2fdff5e2a7d4afd"
+    },
+    {
+      "path": "scripts/432.js",
+      "sha256": "7909c55e9c33adcfd369149ca49c017370e79c9209e4c0fbfd303d78a85fc785"
+    },
+    {
+      "path": "scripts/581.js",
+      "sha256": "7a3123a993d213c616fd52249edbc5569d51a81f627ee67d1af61d3f7d2f4ef2"
+    },
+    {
+      "path": "scripts/654.js",
+      "sha256": "3c0b72c53014e05ecaefb24b21caf06303cdc68d1931a64c3357af6e6ca8d87e"
+    },
+    {
+      "path": "scripts/736.js",
+      "sha256": "a035ccf861c193bb904ffa350b230e6ed2527fc2ccc3f0747471face8344b557"
+    },
+    {
+      "path": "scripts/883.css",
+      "sha256": "1b1f9bb1d744e611ef8e6704a04ae547b529dd504806e67933164db397b3a916"
+    },
+    {
+      "path": "scripts/883.js",
+      "sha256": "82c4195b814f9860bc74d4ff705b2b049b33653cce2472e91f9861a35dae207d"
+    },
+    {
+      "path": "scripts/lib-polyfill.js",
+      "sha256": "e8676be072b30c4e69082ceadca7e8961cc5f3f14810c339ce8ae74e9f5c88bc"
+    },
+    {
+      "path": "scripts/plugin-account-info.js",
+      "sha256": "34def06a6ca02f1663e72a3bac756ce2f79bda90619b69b0dd511f849e5426b8"
+    },
+    {
+      "path": "scripts/plugin-copy-style.js",
+      "sha256": "bb8b4c66aeedd6c094bb47d3912a669a66484c754455403b7ef9e34cf10a2aa5"
+    },
+    {
+      "path": "scripts/plugin-data-links-manager.js",
+      "sha256": "c38fa45bbe7becd30d927eede28af1b44cb8a45b08c74f401b6845442bc37817"
+    },
+    {
+      "path": "scripts/plugin-loader.js",
+      "sha256": "9d968fd7cfff66aa3b704446e7ffb9c404892d3c13c3d30c7cba8f62f2be1188"
+    },
+    {
+      "path": "scripts/plugin-main.js",
+      "sha256": "17b0555f0acf407ad488a2ffcf7a63a50746f6bc14918850b6a01c66661571df"
+    },
+    {
+      "path": "scripts/plugin-migrate-from-ms-office.js",
+      "sha256": "040830758e47b1f1fc46ffec100d4a75bfa138884ad29c8d80b1335f80030d8d"
+    },
+    {
+      "path": "scripts/plugin-table.js",
+      "sha256": "02ea721d65ea109fd076ca78b58551dc3c3b5cea875be22c8dea73673a2c09c7"
+    },
+    {
+      "path": "scripts/plugin-update-all.js",
+      "sha256": "d51381e20cf8afad1cb5e89903f6539050828d4a3e99da7e8baa9b4e6af0cd8f"
+    },
+    {
+      "path": "translations/langs.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "vendor/luckysheet/LICENSE",
+      "sha256": "79e17f0a81fda6239d43498e4289cc2ea0c84afa3cecf21367879d0c7e42d380"
+    },
+    {
+      "path": "vendor/luckysheet/assets/iconfont/Anton-Regular.ttf",
+      "sha256": "83be67769f0287a34b25ff70297b58ef1c0b259939cbea11a0768204237834db"
+    },
+    {
+      "path": "vendor/luckysheet/assets/iconfont/HanaleiFill-Regular.ttf",
+      "sha256": "1916f208a0e8c2d1b9535e26f8f77e45b641e98f9bf16e809cdd478367b641db"
+    },
+    {
+      "path": "vendor/luckysheet/assets/iconfont/Pacifico-Regular.ttf",
+      "sha256": "5e8c9c1d067ebc5f79edb7fc8e1656ef7ac637f85fec51b167cf51fd79e3161a"
+    },
+    {
+      "path": "vendor/luckysheet/assets/iconfont/demo.css",
+      "sha256": "fa3d25fcc1338cf470e5dac0e219a759b62651ef0993c278dc99161d921848a6"
+    },
+    {
+      "path": "vendor/luckysheet/assets/iconfont/iconfont.css",
+      "sha256": "706a1da013f982827ddabe3e48e601028809e1637b7eb21e90346d80541567c6"
+    },
+    {
+      "path": "vendor/luckysheet/assets/iconfont/iconfont.eot",
+      "sha256": "fab6fe8cf359fcd660dff80779699dc0413bb54bc9d4e9e1fe1948fcc606e7b1"
+    },
+    {
+      "path": "vendor/luckysheet/assets/iconfont/iconfont.js",
+      "sha256": "37f2e360743527387314ce36eeeece20558ad59fa012c1fb31668babf9691d9e"
+    },
+    {
+      "path": "vendor/luckysheet/assets/iconfont/iconfont.json",
+      "sha256": "d06acf609acd9a8dcbeefb46363bcb45ebfa60988e554164fcca5b7605ee0d4e"
+    },
+    {
+      "path": "vendor/luckysheet/assets/iconfont/iconfont.svg",
+      "sha256": "55fb6aee1fc9fdc91c66f522d7128e8af151b4fad57e80bbbf0cd2b5aa4fb6c4"
+    },
+    {
+      "path": "vendor/luckysheet/assets/iconfont/iconfont.ttf",
+      "sha256": "193da0ee91a0aa480b07c00271877b871f81cdb61178adf6bead8c221b73f354"
+    },
+    {
+      "path": "vendor/luckysheet/assets/iconfont/iconfont.woff",
+      "sha256": "33ac397102576d8db54e2012e54e4d9b2ebdb456f3b0f5025ef4393c1464ad56"
+    },
+    {
+      "path": "vendor/luckysheet/assets/iconfont/iconfont.woff2",
+      "sha256": "22f1c91ba40d2573a9def76c28b55ad4250e78cc28cc6bce89f2663bccc728b5"
+    },
+    {
+      "path": "vendor/luckysheet/css/EwaAntH.gif",
+      "sha256": "c9387123d1ef8ce3c8a6a4c40ba730690d14a475f102ad72d9e8befeedf355c8"
+    },
+    {
+      "path": "vendor/luckysheet/css/EwaAntV.gif",
+      "sha256": "6330009d89045ca1bc191614c7acbe21d47bb8b606689a46279490a7425783bb"
+    },
+    {
+      "path": "vendor/luckysheet/css/arrow-down.png",
+      "sha256": "7336b307ec8811406017d7e630f9a4e40a83e29bbbe25b3e2c522917bcaa99a0"
+    },
+    {
+      "path": "vendor/luckysheet/css/loading.gif",
+      "sha256": "bb92af75ee631df5c8267b834627256950a57a58af5d20d7a641caa4f0276fca"
+    },
+    {
+      "path": "vendor/luckysheet/css/luckysheet.css",
+      "sha256": "cee75f456f5572bc364a6f4fc6351e01a5a676676ea546a149b8a02d2d09438d"
+    },
+    {
+      "path": "vendor/luckysheet/css/menuSprite.svg",
+      "sha256": "e8c724a82abfa1e65be414f02b10e630a981a2828c9587762bf3f761b8ad4ea2"
+    },
+    {
+      "path": "vendor/luckysheet/css/paint_16px.ico",
+      "sha256": "9647570953d609f8560c3e61d74f0a3c191eb2cf6890f23e62b2e7fc05cac6ba"
+    },
+    {
+      "path": "vendor/luckysheet/css/paint_24px.ico",
+      "sha256": "198d193e99729b21f345e72e2b6ab15c506b9fcaeece9f4632cd977b32d1a8bb"
+    },
+    {
+      "path": "vendor/luckysheet/css/paint_32px.ico",
+      "sha256": "d1433ae512c3b2a5c056175b4617ab83c9bcb370e5534100ca83f8046706623c"
+    },
+    {
+      "path": "vendor/luckysheet/css/sprite38.svg",
+      "sha256": "a038bf80e51838bb77f96f1a119f476754b034eb8d874ef59ce695348a7a458b"
+    },
+    {
+      "path": "vendor/luckysheet/css/waffle_sprite.png",
+      "sha256": "5b2f8581f3db2de166cbcbadf3e4256167ffb43d897d22e327840f9cd1d16405"
+    },
+    {
+      "path": "vendor/luckysheet/fonts/FontAwesome.otf",
+      "sha256": "444dd4366615ffc4a16d012b2fa90137065d3ccb410fa6fd5e4ddd7b5e4ffcd5"
+    },
+    {
+      "path": "vendor/luckysheet/fonts/fontawesome-webfont.eot",
+      "sha256": "7bfcab6db99d5cfbf1705ca0536ddc78585432cc5fa41bbd7ad0f009033b2979"
+    },
+    {
+      "path": "vendor/luckysheet/fonts/fontawesome-webfont.svg",
+      "sha256": "fc378232f9dad500890aa9e0bdd030a53d2f317d517393a3b91400b4ddce4c7c"
+    },
+    {
+      "path": "vendor/luckysheet/fonts/fontawesome-webfont.ttf",
+      "sha256": "aa58f33f239a0fb02f5c7a6c45c043d7a9ac9a093335806694ecd6d4edc0d6a8"
+    },
+    {
+      "path": "vendor/luckysheet/fonts/fontawesome-webfont.woff",
+      "sha256": "ba0c59deb5450f5cb41b3f93609ee2d0d995415877ddfa223e8a8a7533474f07"
+    },
+    {
+      "path": "vendor/luckysheet/fonts/fontawesome-webfont.woff2",
+      "sha256": "2adefcbc041e7d18fcf2d417879dc5a09997aa64d675b7a3c4b6ce33da13f3fe"
+    },
+    {
+      "path": "vendor/luckysheet/luckysheet.umd.js",
+      "sha256": "31849986ede012df3b45805ba587db7fedec62f7ea79b59b948d331a693e028c"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/css/pluginsCss.css",
+      "sha256": "ba62ebec79681d968ff5cf6bfa8c932afcc8e6a078353d3fb9e28ab4534e611b"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/images/CFcolorGradation.png",
+      "sha256": "49a75cecb90ea8dbca743263d4fbd7eeea9e1062a6f9cac5946a91ca83fbe346"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/images/CFdataBar.png",
+      "sha256": "3228678244e98ff5d0f03a586d8a91fdd215fb394ea83fc760e2d8e7d7832b4b"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/images/CFicons.png",
+      "sha256": "3e33f3c16fd2f6385567a3559fe6d84c1069fec2f7dd466cd7cb4ebda22fcd1e"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/images/icon_dropCell.png",
+      "sha256": "9cf5ca1d2090e7e0d899824baa4c71e09cb33ab3401de004f10c7ec6a830af18"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/images/js.png",
+      "sha256": "d3769ae7f2799a52406bed696b70f47ffa6963b22878cace4282e38cf4a0f186"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/images/ui-icons_444444_256x240.png",
+      "sha256": "97eeaa84e1dc92b7ada0f86c3d690e0a9735730dbcaa3de49e76b829029d5a37"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/images/ui-icons_555555_256x240.png",
+      "sha256": "09b692316e9cb755b3136a2155172e021e2a9c823c77270b7f83b70e3e05ec1f"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/images/ui-icons_777620_256x240.png",
+      "sha256": "71052fdd2f04de2a6eed567c9870b0db0659bf02aabf34ca6bb03ef6cda27070"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/images/ui-icons_777777_256x240.png",
+      "sha256": "0b67a0990906cf46249fd62ffec18fe3a79095e7ed91f2249a35455e9506a8cb"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/images/ui-icons_cc0000_256x240.png",
+      "sha256": "d8cb1553592a85b333d55afa6da527740c026223fcc2d3afa4480070ff2d4e9f"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/images/ui-icons_ffffff_256x240.png",
+      "sha256": "59a9420867e3096c33824a07824c25aef969fef0a17fea763fff45cf16579e48"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/js/plugin.js",
+      "sha256": "d62f18154760f89e03686c02d758799a778b3d7e2d8b2723d9720a7ec2ad2b66"
+    },
+    {
+      "path": "vendor/luckysheet/plugins/plugins.css",
+      "sha256": "f104ac7f089a0b6d57d65d37b7d49e9cc9df671368104335a2c5b8f138196188"
+    },
+    {
+      "path": "vendor/sheetjs/xlsx.full.min.js",
+      "sha256": "e47dba0cf195ff5c66fd3c4d33a8f194542b708fa3df5c795579a643b3627cdf"
+    },
+    {
+      "path": "vendor/svelte-gantt/LICENSE.txt",
+      "sha256": "239e806d15279be0281151d6688a65700160bc6a47a90be19d0057faf4ebe9bb"
+    }
+  ]
+}
